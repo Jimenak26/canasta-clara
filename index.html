@@ -121,6 +121,14 @@ h2{font-size:26px;font-weight:800;margin:4px 0 4px}
 .r small{display:block;color:var(--mut);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .r .p{text-align:right;font-weight:800}
 .empty{color:var(--mut);text-align:center;padding:36px 10px;font-size:17px}
+.mini{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px}
+.mini button,.mini a{border:0;background:none;color:var(--gt);font-weight:800;font-size:16px;min-height:44px;padding:0;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.hist{margin-top:8px;background:var(--g2);border-radius:14px;padding:12px}
+.hist p{margin:0;font-size:15px}
+.hist svg{display:block;width:100%;height:110px;margin-top:8px}
+details{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:4px 16px;margin-top:18px}
+summary{min-height:52px;display:flex;align-items:center;font-weight:800;cursor:pointer}
+details p{font-size:16px;margin:0 0 12px}
 </style>
  <section id="v-buscar" hidden>
   <h2>Buscar productos</h2>
@@ -165,6 +173,9 @@ const fFecha=f=>{if(!f)return'';const[y,m,d]=f.split('-').map(Number);return new
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('ah-'+k))??d}catch(e){return d}};
 const put=(k,v)=>{try{localStorage.setItem('ah-'+k,JSON.stringify(v))}catch(e){}};
 
+// Número de WhatsApp que recibe los reportes de precios (con 593, sin + ni espacios). Vacío = botón oculto.
+const CONTACTO_WA='';
+let H=null;
 const CANASTAS=[
  {id:'semana',n:'Canasta de la semana',ic:'ti-shopping-cart',d:'Lo básico para la casa',p:['arroz-2kg','azucar-2kg','aceite-2l','fideo-400g','lenteja-500g','leche-1l','huevos-30','atun-180g','sal-1kg','papel-higienico-12']},
  {id:'despensa',n:'Despensa básica',ic:'ti-bowl',d:'Granos y enlatados',p:['arroz-2kg','azucar-2kg','aceite-2l','fideo-400g','lenteja-500g','frejol-500g','harina-1kg','sal-1kg','sardina-425g','salsa-tomate-400g']},
@@ -230,6 +241,8 @@ function vBuscar(){
    <button class="ib${en?' on':''}" data-add="${esc(p.id)}" aria-label="${en?'Quitar de':'Agregar a'} mi lista"><i class="ti ti-${en?'check':'plus'}" aria-hidden="true"></i></button></div>
    <div class="bp"><span class="tag">${$$(f[0].precio)}</span><span>en <b>${esc(f[0].t)}</b>${f[0].producto?`<br><small style="color:var(--mut)">${esc(f[0].producto)}</small>`:''}</span></div>
    ${f.slice(1).map(r=>`<div class="r"><span>${esc(r.t)}${r.producto?`<small>${esc(r.producto)}</small>`:''}</span><span class="p">${$$(r.precio)}</span></div>`).join('')}
+   <div class="mini"><button data-h="${esc(p.id)}" aria-expanded="false"><i class="ti ti-chart-line" aria-hidden="true"></i>Ver historial</button>${CONTACTO_WA?`<a target="_blank" rel="noopener" href="https://wa.me/${CONTACTO_WA}?text=${encodeURIComponent('Hola Ahorrito, el precio de '+p.nombre+' no está bien. Supermercado: … Precio real: $…')}"><i class="ti ti-flag" aria-hidden="true"></i>Reportar precio</a>`:''}</div>
+   <div class="hist" id="h-${esc(p.id)}" hidden></div>
   </article>`}).join('');
 }
 function vLista(){
@@ -260,9 +273,29 @@ function vAhorro(){
   ${compras.length?`<div class="box">${compras.slice().reverse().slice(0,12).map(c=>`<div class="it"><span class="n">${esc(c.tienda)}<small>${esc(fFecha(c.fecha))}, total ${$$(c.total)}</small></span><span class="v" style="color:var(--ot)">+${$$(c.ahorro)}</span></div>`).join('')}</div>`:'<p class="note">Cuando compres con tu lista, toca "Ya compré" y aquí se suma lo que ahorraste frente al supermercado más caro.</p>'}
   <h3 style="font-size:21px;margin-top:20px">Avisos de precio</h3>
   ${al.length?`<div class="box">${al.map(id=>{const p=prod(id),m=minP(p),a=alertas[id];return `<div class="it"><span class="n">${esc(p.nombre)}<small>${m<a.precio?'Bajó desde '+$$(a.precio):'Precio al marcar: '+$$(a.precio)}</small></span><span class="v">${$$(m)}</span><button class="ib al on" data-al="${esc(id)}" aria-label="Quitar aviso"><i class="ti ti-bell-off" aria-hidden="true"></i></button></div>`}).join('')}</div>`:'<p class="note">Toca la campana de un producto en Buscar y te avisaremos aquí arriba cuando baje de precio.</p>'}
-  <p class="note">Los avisos aparecen cuando abres Ahorrito.</p>`;
+  <p class="note">Los avisos aparecen cuando abres Ahorrito.</p>
+  <details><summary>Cómo funciona Ahorrito</summary>
+   <p>Cada mañana revisamos los precios publicados en las tiendas en línea de Supermaxi, Akí, Tía, Mi Comisariato (Frecuento) y Coral. Ya incluyen IVA. En algunos locales pueden variar un poco.</p>
+   <p>Cada cadena vende marcas distintas, así que comparamos el producto equivalente más barato de cada una. Debajo de cada precio ves la marca exacta.</p>
+   <p>El orden de los precios nunca se paga: el más barato siempre aparece primero.</p>
+  </details>
+  <details><summary>Tu privacidad</summary>
+   <p>Ahorrito no te pide cuenta, correo ni teléfono. Tu lista, tus compras y tus avisos se guardan solo en este celular y no los enviamos a nadie.</p>
+  </details>`;
 }
 
+function historial(id){
+ const box=$('h-'+id);
+ const dias=H?Object.keys(H).sort().filter(f=>H[f][id]):[];
+ const pts=dias.map(f=>({f,v:Math.min(...Object.values(H[f][id]))}));
+ if(pts.length<2){box.innerHTML=`<p>Empezamos a guardar precios el ${esc(fFecha(dias[0]||D.actualizado))}. Este gráfico se llena con cada día que pasa.</p>`;return}
+ const a=pts[0],z=pts[pts.length-1],dif=z.v-a.v;
+ const lo=Math.min(...pts.map(x=>x.v)),hi=Math.max(...pts.map(x=>x.v)),W=300,Hh=100,pad=8;
+ const X=i=>pad+i*(W-2*pad)/(pts.length-1),Y=v=>hi===lo?Hh/2:Hh-pad-(v-lo)/(hi-lo)*(Hh-2*pad);
+ box.innerHTML=`<p>Precio más bajo de cada día. ${dif<-0.004?`Bajó ${$$(-dif)}`:dif>0.004?`Subió ${$$(dif)}`:'Sin cambios'} desde el ${esc(fFecha(a.f))}.</p>
+  <svg viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" role="img" aria-label="Historial de precios"><polyline fill="none" stroke="#ff7a00" stroke-width="3" stroke-linejoin="round" points="${pts.map((x,i)=>X(i)+','+Y(x.v)).join(' ')}"/>${pts.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x.v)}" r="3" fill="#ff7a00"/>`).join('')}</svg>
+  <p style="display:flex;justify-content:space-between;color:var(--mut);font-size:14px"><span>${esc(fFecha(a.f))}: ${$$(a.v)}</span><span>Hoy: ${$$(z.v)}</span></p>`;
+}
 function cuenta(){const n=Object.keys(lista).filter(prod).length;$('cnt').textContent=n;$('cnt').hidden=!n}
 function avisos(){
  const bajas=Object.entries(alertas).map(([id,a])=>{const p=prod(id);if(!p)return null;const f=filas(p)[0];return f&&f.precio<a.precio-0.004?{p,f,a}:null}).filter(Boolean);
@@ -289,6 +322,7 @@ $('cats').onclick=e=>{const b=e.target.closest('[data-cat]');if(!b)return;cat=b.
 document.querySelector('main').addEventListener('click',e=>{
  const b=e.target.closest('button,[data-go]');if(!b||!D)return;
  if(b.dataset.go)return ir(b.dataset.go);
+ if(b.dataset.h){const box=$('h-'+b.dataset.h),abrir=box.hidden;box.hidden=!abrir;b.setAttribute('aria-expanded',abrir);if(abrir)historial(b.dataset.h);return}
  if(b.dataset.add){const id=b.dataset.add;if(lista[id])delete lista[id];else lista[id]=1;put('lista',lista);vBuscar();cuenta()}
  else if(b.dataset.al){const id=b.dataset.al;if(alertas[id])delete alertas[id];else alertas[id]={precio:minP(prod(id))};put('alertas',alertas);vista==='ahorro'?vAhorro():vBuscar()}
  else if(b.dataset.p){lista[b.dataset.p]++;put('lista',lista);vLista();cuenta()}
@@ -299,6 +333,7 @@ fetch('datos/precios.json?v='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.jso
  D=d;
  $('sub').textContent=`Precios del ${fFecha(d.actualizado)} en 5 supermercados`;
  ir('inicio');avisos();
+ fetch('datos/historial.json?v='+Date.now()).then(r=>r.ok?r.json():null).then(h=>{H=h}).catch(()=>{});
 }).catch(()=>{$('cans').innerHTML='<p class="empty">No pudimos cargar los precios. Revisa tu conexión y vuelve a abrir Ahorrito.</p>'});
 
 if('serviceWorker' in navigator&&location.hostname.endsWith('github.io')){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}

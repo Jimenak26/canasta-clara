@@ -25,6 +25,8 @@ from bs4 import BeautifulSoup
 
 AQUI = Path(__file__).resolve().parent
 SALIDA = AQUI.parent / "datos" / "precios.json"
+HISTORIAL = AQUI.parent / "datos" / "historial.json"
+DIAS_HISTORIAL = 120
 ECUADOR = timezone(timedelta(hours=-5))
 PAUSA = 1.5
 
@@ -270,10 +272,31 @@ def main():
         "productos": productos,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
 
+    guardar_historial(hoy, productos)
     print(f"Precios leídos hoy: {ok}. Sin leer: {len(fallos)}.")
     for f_ in fallos:
         print(f"  - {f_}")
     return 0
+
+
+def guardar_historial(hoy, productos):
+    """Guarda los precios leídos hoy en historial.json: {fecha: {producto: {tienda: precio}}}.
+    Solo se guardan precios vigentes (leídos hoy o puestos a mano) y los últimos DIAS_HISTORIAL días."""
+    hist = {}
+    if HISTORIAL.exists():
+        try:
+            hist = json.loads(HISTORIAL.read_text("utf-8"))
+        except ValueError:
+            hist = {}
+    dia = {}
+    for p in productos:
+        vig = {k: v["precio"] for k, v in p["precios"].items() if v.get("vigente", True) and v.get("fecha") == hoy}
+        if vig:
+            dia[p["id"]] = vig
+    if dia:
+        hist[hoy] = dia
+    fechas = sorted(hist)[-DIAS_HISTORIAL:]
+    HISTORIAL.write_text(json.dumps({f: hist[f] for f in fechas}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 if __name__ == "__main__":
