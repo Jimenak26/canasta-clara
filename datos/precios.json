@@ -1,7 +1,6 @@
 {
  "actualizado": "2026-12-16",
  "ciudad": "Guayaquil",
- "demo": true,
  "tiendas": {
   "supermaxi": "Supermaxi",
   "aki": "Akí",
@@ -11,35 +10,6 @@
  },
  "productos": [
   {
-   "id": "arroz-5lb",
-   "nombre": "Arroz blanco 5 lb",
-   "categoria": "Granos",
-   "cantidad": 5.0,
-   "unidad": "lb",
-   "precios": {
-    "supermaxi": {
-     "precio": 3.26,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 2.89,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 2.97,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 2.9,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
    "id": "arroz-2kg",
    "nombre": "Arroz blanco 2 kg",
    "categoria": "Granos",
@@ -47,29 +17,34 @@
    "unidad": "kg",
    "precios": {
     "supermaxi": {
-     "precio": 2.92,
+     "precio": 2.99,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/arroz-blanco-seleccionado-premium-grado-1-banquete-2-kg-1324246",
+     "producto": "Arroz Blanco Seleccionado Premium Grado 1 BANQUETE 2 Kg"
     },
     "aki": {
-     "precio": 2.78,
+     "precio": 2.99,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/arroz-blanco-seleccionado-premium-grado-1-banquete-2-kg-1324246",
+     "producto": "Arroz Blanco Seleccionado Premium Grado 1 BANQUETE 2 Kg"
     },
     "tia": {
-     "precio": 2.59,
+     "precio": 2.79,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/arroz-aliada-en-tu-ahorro-2-kg-259140000.html",
+     "producto": "ARROZ ALIADA EN TU AHORRO 2 KG"
     },
     "mi_comisariato": {
-     "precio": 2.96,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
      "precio": 2.88,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/arroz-calidad-solo-arroz-2-kg/909489/",
+     "producto": "Arroz Calidad Solo Arroz 2 kg"
+    },
+    "coral": {
+     "precio": 3.44,
+     "fecha": "2026-12-16",
+     "url": "https://coralhipermercados.com/arroz-banquete-2kg-9709.html",
+     "producto": "Arroz Banquete 2kg"
     }
    }
   },
@@ -81,53 +56,34 @@
    "unidad": "kg",
    "precios": {
     "supermaxi": {
-     "precio": 3.02,
+     "precio": 2.18,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 2.39,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 2.44,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 2.68,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "aceite-1l",
-   "nombre": "Aceite vegetal 1 L",
-   "categoria": "Aceites",
-   "cantidad": 1.0,
-   "unidad": "l",
-   "precios": {
-    "supermaxi": {
-     "precio": 3.17,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/azucar-blanca-granulada-de-mesa-tababuela-funda-2-kg-1497963",
+     "producto": "Azúcar Blanca Granulada De Mesa TABABUELA Funda 2 Kg"
     },
     "aki": {
-     "precio": 2.76,
+     "precio": 2.18,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/p-1497963",
+     "producto": "Azúcar Blanca Granulada De Mesa TABABUELA Funda 2 Kg"
     },
     "tia": {
-     "precio": 2.56,
+     "precio": 2.29,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/azucar-san-carlos-2-kg-251221000.html",
+     "producto": "AZUCAR SAN CARLOS 2 KG"
+    },
+    "mi_comisariato": {
+     "precio": 2.13,
+     "fecha": "2026-12-16",
+     "url": "https://www.frecuento.com/azucar-mi-comisariato-2-kg/909505/",
+     "producto": "Azúcar Mi Comisariato 2 kg"
     },
     "coral": {
-     "precio": 2.92,
+     "precio": 2.18,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/azucar-blanca-san-carlos-2kg-8859.html",
+     "producto": "Azúcar Blanca San Carlos 2kg"
     }
    }
   },
@@ -139,63 +95,61 @@
    "unidad": "l",
    "precios": {
     "supermaxi": {
-     "precio": 5.87,
+     "precio": 5.0,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 5.39,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/aceite-comestible-original-la-favorita-2000-ml-836252",
+     "producto": "Aceite Comestible Original LA FAVORITA 2000 Ml"
     },
     "tia": {
-     "precio": 5.57,
+     "precio": 4.95,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/aceite-la-favorita-2-l-257474000.html",
+     "producto": "ACEITE LA FAVORITA 2 L"
     },
     "mi_comisariato": {
-     "precio": 5.37,
+     "precio": 4.75,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 5.51,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/aceite-la-favorita-2-l/909442/",
+     "producto": "Aceite La Favorita 2 L"
     }
    }
   },
   {
    "id": "fideo-400g",
-   "nombre": "Fideo tallarín 400 g",
+   "nombre": "Fideo 400 g",
    "categoria": "Granos",
    "cantidad": 400.0,
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 1.06,
+     "precio": 0.59,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/tallarin-no-87-la-original-400-g-1907880",
+     "producto": "Tallarín No 87 LA ORIGINAL 400 G"
     },
     "aki": {
-     "precio": 0.99,
+     "precio": 0.59,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/tallarin-no-87-la-original-400-g-1907880",
+     "producto": "Tallarín No 87 LA ORIGINAL 400 G"
     },
     "tia": {
-     "precio": 0.89,
+     "precio": 0.79,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/fideos-bolonia-400-g-codo-258747000.html",
+     "producto": "FIDEOS BOLONIA 400 G CODO"
     },
     "mi_comisariato": {
-     "precio": 0.9,
+     "precio": 0.89,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/fideo-tallarin-n87-cayambe-400-g/909783/",
+     "producto": "Fideo Tallarín N°87 Cayambe 400 g"
     },
     "coral": {
-     "precio": 0.86,
+     "precio": 0.68,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/fideo-flor-de-oro-tallarin-400g.html",
+     "producto": "FIDEO FLOR DE ORO TALLARIN 400G"
     }
    }
   },
@@ -206,98 +160,68 @@
    "cantidad": 500.0,
    "unidad": "g",
    "precios": {
-    "supermaxi": {
-     "precio": 1.41,
-     "fecha": "2026-12-16",
-     "url": null
-    },
     "aki": {
-     "precio": 1.29,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
      "precio": 1.22,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/lenteja-natural-aki-500-g-358073",
+     "producto": "Lenteja Natural AKÍ 500 G"
+    },
+    "tia": {
+     "precio": 0.79,
+     "fecha": "2026-12-16",
+     "url": "https://www.tia.com.ec/lenteja-aliada-en-tu-ahorro-500-g-259848000.html",
+     "producto": "LENTEJA ALIADA EN TU AHORRO 500 G"
     },
     "mi_comisariato": {
-     "precio": 1.27,
+     "precio": 0.99,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/lenteja-prodicereal-500-g/1092026/",
+     "producto": "Lenteja Prodicereal 500 g"
     },
     "coral": {
-     "precio": 1.29,
+     "precio": 1.13,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/lentejon-mas-corona-500g-9544.html",
+     "producto": "Lenteja Más Corona Lentejon 500g"
     }
    }
   },
   {
    "id": "frejol-500g",
-   "nombre": "Fréjol rojo 500 g",
+   "nombre": "Fréjol 500 g",
    "categoria": "Granos",
    "cantidad": 500.0,
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 1.72,
+     "precio": 1.18,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/frejol-rojo-el-artesanal-500-g-1986699",
+     "producto": "Fréjol Rojo EL ARTESANAL 500 G"
     },
     "aki": {
-     "precio": 1.44,
+     "precio": 0.78,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/frejol-negro-el-artesanal-500-g-1925926",
+     "producto": "Frejol Negro EL ARTESANAL 500 G"
     },
     "tia": {
-     "precio": 1.56,
+     "precio": 0.79,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/frejol-negro-aliada-en-tu-ahorro-500-g-259956000.html",
+     "producto": "FREJOL NEGRO ALIADA EN TU AHORRO 500 G"
     },
     "mi_comisariato": {
-     "precio": 1.68,
+     "precio": 0.93,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/frejol-negro-mi-comisariato-500g/911258/",
+     "producto": "Fréjol Negro Mi Comisariato 500g"
     },
     "coral": {
-     "precio": 1.54,
+     "precio": 1.57,
      "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "avena-400g",
-   "nombre": "Avena en hojuelas 400 g",
-   "categoria": "Granos",
-   "cantidad": 400.0,
-   "unidad": "g",
-   "precios": {
-    "supermaxi": {
-     "precio": 1.4,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 1.29,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 1.24,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 1.32,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 1.35,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/frejol-negro-la-pradera-500g-9519.html",
+     "producto": "Fréjol La Pradera Negro 500g"
     }
    }
   },
@@ -309,63 +233,73 @@
    "unidad": "kg",
    "precios": {
     "supermaxi": {
-     "precio": 1.51,
+     "precio": 2.12,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/harina-sin-polvo-para-hornear-ya-1-kg-874655",
+     "producto": "Harina Sin Polvo Para Hornear YA 1 KG"
     },
     "aki": {
-     "precio": 1.47,
+     "precio": 2.25,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/harina-de-trigo-con-polvo-hornear-santa-lucia-1000-g-351888",
+     "producto": "Harina De Trigo Con Polvo Hornear SANTA LUCÍA 1000 G"
     },
     "tia": {
-     "precio": 1.5,
+     "precio": 1.49,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/harina-de-trigo-fortificada-toscana-1-kg-255562000.html",
+     "producto": "HARINA DE TRIGO FORTIFICADA TOSCANA 1 KG"
     },
     "mi_comisariato": {
-     "precio": 1.45,
+     "precio": 1.32,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/harina-de-trigo-mi-comisariato-con-polvo-de-hornear-1-kg/911175/",
+     "producto": "Harina de Trigo Mi Comisariato con Polvo de Hornear 1 kg"
     },
     "coral": {
-     "precio": 1.44,
+     "precio": 1.2,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/harina-de-trigo-sin-polvo-coral-1kg-x99009r-un.html",
+     "producto": "Harina De Trigo Sin Polvo De Hornear Coral 1kg"
     }
    }
   },
   {
    "id": "sal-1kg",
-   "nombre": "Sal yodada 1 kg",
+   "nombre": "Sal 1 kg",
    "categoria": "Granos",
    "cantidad": 1.0,
    "unidad": "kg",
    "precios": {
     "supermaxi": {
-     "precio": 0.7,
+     "precio": 0.64,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/sal-marina-fina-de-mesa-proalmex-1-kg-1745744",
+     "producto": "Sal Marina Fina De Mesa PROALMEX 1 Kg"
     },
     "aki": {
-     "precio": 0.55,
+     "precio": 0.52,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/sal-super-refinada-cris-sal-1000-g-362147",
+     "producto": "Sal Super Refinada CRIS-SAL 1000 G"
     },
     "tia": {
-     "precio": 0.55,
+     "precio": 0.29,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/sal-yodada-aliada-en-tu-ahorro-1-kg-259177000.html",
+     "producto": "SAL YODADA ALIADA EN TU AHORRO 1 KG"
     },
     "mi_comisariato": {
-     "precio": 0.61,
+     "precio": 0.29,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/sal-de-mesa-madrina-1-kg/1112905/",
+     "producto": "Sal de Mesa Madrina 1 kg"
     },
     "coral": {
-     "precio": 0.54,
+     "precio": 0.53,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/sal-crisal-1kg-7405.html",
+     "producto": "Sal Fina De Mesa Cris Crisal 1kg"
     }
    }
   },
@@ -377,24 +311,28 @@
    "unidad": "l",
    "precios": {
     "supermaxi": {
-     "precio": 1.11,
+     "precio": 0.79,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/leche-entera-entera-en-funda-el-artesanal-1000-ml-2012964",
+     "producto": "Leche Entera Entera En Funda EL ARTESANAL 1000 Ml"
     },
     "aki": {
-     "precio": 1.09,
+     "precio": 0.79,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/leche-entera-entera-en-funda-el-artesanal-1000-ml-2012964",
+     "producto": "Leche Entera Entera En Funda EL ARTESANAL 1000 Ml"
     },
     "tia": {
-     "precio": 1.0,
+     "precio": 0.95,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/leche-aliada-en-tu-ahorro-tetrabrik-1-l-entera-c-339603000.html",
+     "producto": "LECHE ALIADA EN TU AHORRO TETRABRIK 1 L ENTERA C"
     },
     "mi_comisariato": {
-     "precio": 1.08,
+     "precio": 1.26,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/leche-entera-reyleche-carton-1l/908754/",
+     "producto": "Leche Entera Reyleche Cartón 1L"
     }
    }
   },
@@ -406,48 +344,34 @@
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 5.42,
+     "precio": 2.54,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/leche-en-polvo-fortificada-el-artesanal-400-g-1990178",
+     "producto": "Leche En Polvo Fortificada EL ARTESANAL 400 G"
     },
     "aki": {
-     "precio": 4.88,
+     "precio": 2.54,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/leche-en-polvo-fortificada-el-artesanal-400-g-1990178",
+     "producto": "Leche En Polvo Fortificada EL ARTESANAL 400 G"
     },
     "tia": {
-     "precio": 4.49,
+     "precio": 2.65,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/leche-en-polvo-aliada-en-tu-ahorro-400-g-entera-339608000.html",
+     "producto": "LECHE EN POLVO ALIADA EN TU AHORRO 400 G ENTERA"
     },
     "mi_comisariato": {
-     "precio": 4.9,
+     "precio": 3.12,
      "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "yogur-1l",
-   "nombre": "Yogur bebible 1 L",
-   "categoria": "Lácteos",
-   "cantidad": 1.0,
-   "unidad": "l",
-   "precios": {
-    "aki": {
-     "precio": 2.39,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 2.29,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/leche-en-polvo-fortificada-nutri-funda-400-g/924799/",
+     "producto": "Leche en Polvo Fortificada Nutri Funda 400 g"
     },
     "coral": {
-     "precio": 2.39,
+     "precio": 3.1,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/leche-en-polvo-el-ordeno-400g-7854.html",
+     "producto": "Leche Entera Modificada El Ordeño Funda"
     }
    }
   },
@@ -459,29 +383,28 @@
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 3.89,
+     "precio": 3.64,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/queso-fresco-fabrilav-500-g-1688299",
+     "producto": "Queso Fresco FABRILAV 500 G"
     },
     "aki": {
-     "precio": 3.85,
+     "precio": 3.39,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/queso-fresco-cayambe-gonzalez-500-g-1734312",
+     "producto": "Queso Fresco Cayambe GONZALEZ 500 G"
     },
     "tia": {
-     "precio": 3.56,
+     "precio": 3.99,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 3.82,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/queso-fresco-el-guarandeno-500-g-278104000.html",
+     "producto": "QUESO FRESCO EL GUARANDENO 500 G"
     },
     "coral": {
-     "precio": 4.04,
+     "precio": 3.59,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/queso-fresco-nutri-500g-7789.html",
+     "producto": "Queso Fresco Nutri 500g"
     }
    }
   },
@@ -493,58 +416,55 @@
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 2.58,
+     "precio": 2.66,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/mantequilla-sin-sal-supermaxi-250-g-359154",
+     "producto": "Mantequilla Sin Sal SUPERMAXI 250 G"
     },
     "aki": {
-     "precio": 2.17,
+     "precio": 2.66,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/mantequilla-sin-sal-aki-250-g-1386836",
+     "producto": "Mantequilla Sin Sal AKÍ 250 G"
     },
     "tia": {
-     "precio": 2.22,
+     "precio": 4.05,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 2.53,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/mantequilla-floralp-250-g-sin-sal-271322000.html",
+     "producto": "MANTEQUILLA FLORALP 250 G SIN SAL"
     },
     "coral": {
-     "precio": 2.17,
+     "precio": 2.73,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/mantequilla-sin-sal-nutri-250g-7826.html",
+     "producto": "Mantequilla Sin Sal Nutri 250g"
     }
    }
   },
   {
    "id": "huevos-30",
-   "nombre": "Huevos (cubeta 30 u)",
+   "nombre": "Huevos (30 u)",
    "categoria": "Lácteos",
    "cantidad": 30.0,
    "unidad": "u",
    "precios": {
     "supermaxi": {
-     "precio": 5.32,
+     "precio": 4.24,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/huevos-medianos-el-artesanal-x-30-uds-1942229",
+     "producto": "Huevos Medianos EL ARTESANAL X 30 Uds"
     },
     "aki": {
-     "precio": 4.79,
+     "precio": 4.82,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 5.28,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/huevos-medianos-kiki-riki-x-30-uds-1662434",
+     "producto": "Huevos Medianos KIKI RIKI X 30 Uds"
     },
     "coral": {
-     "precio": 4.95,
+     "precio": 3.78,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/huevos-coral-pequenos-x30-xy8v06d-un.html",
+     "producto": "Huevo De Gallina Coral Pequeños x30"
     }
    }
   },
@@ -556,126 +476,22 @@
    "unidad": "u",
    "precios": {
     "supermaxi": {
-     "precio": 2.22,
+     "precio": 2.29,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/huevos-extra-grandes-kiki-riki-x-12-uds-1188302",
+     "producto": "Huevos Extra Grandes KIKI RIKI X 12 Uds"
     },
     "aki": {
-     "precio": 2.13,
+     "precio": 2.29,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 2.08,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 2.01,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/huevos-extra-grandes-kiki-riki-x-12-uds-1188302",
+     "producto": "Huevos Extra Grandes KIKI RIKI X 12 Uds"
     },
     "coral": {
-     "precio": 2.22,
+     "precio": 2.35,
      "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "pollo-entero-kg",
-   "nombre": "Pollo entero (por kg)",
-   "categoria": "Carnes",
-   "cantidad": 1.0,
-   "unidad": "kg",
-   "precios": {
-    "supermaxi": {
-     "precio": 3.85,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 3.42,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 3.24,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 3.14,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "pechuga-kg",
-   "nombre": "Pechuga de pollo (por kg)",
-   "categoria": "Carnes",
-   "cantidad": 1.0,
-   "unidad": "kg",
-   "precios": {
-    "supermaxi": {
-     "precio": 6.13,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 6.14,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 6.0,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 6.33,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 5.52,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "carne-molida-kg",
-   "nombre": "Carne molida (por kg)",
-   "categoria": "Carnes",
-   "cantidad": 1.0,
-   "unidad": "kg",
-   "precios": {
-    "supermaxi": {
-     "precio": 8.02,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 7.72,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 7.81,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 7.99,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 7.14,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/huevos-medianos-bio-x12-7959.html",
+     "producto": "Huevos Medianos Bio Cubeta De 12 Unidades"
     }
    }
   },
@@ -687,29 +503,16 @@
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 3.11,
+     "precio": 3.4,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 2.72,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 2.43,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 2.63,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/salchichas-vienesa-juris-500-g-350929",
+     "producto": "Salchichas Vienesa JURIS 500 G"
     },
     "coral": {
-     "precio": 2.85,
+     "precio": 3.4,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/salchichas-vienesas-500g-juris-x0m0792-un.html",
+     "producto": "Salchicha Juris Vienesas 500g"
     }
    }
   },
@@ -721,29 +524,34 @@
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 1.7,
+     "precio": 0.98,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/atun-lomitos-en-aceite-de-girasol-el-artesanal-180-g-1872776",
+     "producto": "Atún Lomitos En Aceite De Girasol EL ARTESANAL 180 G"
     },
     "aki": {
-     "precio": 1.61,
+     "precio": 0.98,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/atun-lomitos-en-aceite-de-girasol-el-artesanal-180-g-1872776",
+     "producto": "Atún Lomitos En Aceite De Girasol EL ARTESANAL 180 G"
     },
     "tia": {
-     "precio": 1.43,
+     "precio": 1.05,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/atun-lomitos-en-aceite-girasol-aliada-en-tu-ahorro-180-g-a-f-259964000.html",
+     "producto": "ATUN LOMITOS EN ACEITE GIRASOL ALIADA EN TU AHORRO 180 G A/F"
     },
     "mi_comisariato": {
-     "precio": 1.7,
+     "precio": 1.22,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/atun-mi-comisariato-lomitos-en-aceite-de-girasol-180g/909869/",
+     "producto": "Atún Mi Comisariato Lomitos en Aceite de Girasol 180g"
     },
     "coral": {
-     "precio": 1.48,
+     "precio": 1.61,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/atun-lomitos-en-aceite-abre-facil-real-1-8062.html",
+     "producto": "Atún En Aceite Real Lomitos 180g"
     }
    }
   },
@@ -755,24 +563,34 @@
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 2.21,
+     "precio": 1.14,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/sardina-en-salsa-de-tomate-la-original-425-g-1886852",
+     "producto": "Sardina En Salsa De Tomate LA ORIGINAL 425 G"
     },
     "aki": {
-     "precio": 1.8,
+     "precio": 1.14,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/sardina-en-salsa-de-tomate-la-original-425-g-1886852",
+     "producto": "Sardina En Salsa De Tomate LA ORIGINAL 425 G"
     },
     "tia": {
-     "precio": 1.7,
+     "precio": 1.39,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/sardinas-en-salsa-de-tomate-ta-riko-425-g-a-f-259944000.html",
+     "producto": "SARDINAS EN SALSA DE TOMATE TA'RIKO 425 G A/F"
+    },
+    "mi_comisariato": {
+     "precio": 1.35,
+     "fecha": "2026-12-16",
+     "url": "https://www.frecuento.com/sardinas-en-tomate-mi-comisariato-425g/909566/",
+     "producto": "Sardinas en Tomate Mi Comisariato 425g"
     },
     "coral": {
-     "precio": 1.91,
+     "precio": 1.3,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/sardina-oval-en-salsa-de-tomate-425g-cor-8141.html",
+     "producto": "Sardina Oval Salsa De Tomate Coral 425g"
     }
    }
   },
@@ -784,160 +602,88 @@
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 1.96,
+     "precio": 1.3,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/salsa-de-tomate-clasica-supermaxi-doypack-400-g-1904715",
+     "producto": "Salsa De Tomate Clásica SUPERMAXI Doypack 400 G"
     },
     "aki": {
-     "precio": 1.75,
+     "precio": 1.24,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/salsa-de-tomate-basica-aki-400-g-1904741",
+     "producto": "Salsa De Tomate Básica AKÍ 400 g"
     },
     "tia": {
-     "precio": 1.54,
+     "precio": 1.75,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/salsa-de-tomate-gustadina-doypack-400-g-250105000.html",
+     "producto": "SALSA DE TOMATE GUSTADINA DOYPACK 400 G"
     },
     "mi_comisariato": {
-     "precio": 1.64,
+     "precio": 1.68,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/salsa-de-tomate-gustadina-doypack-400-g/1073611/",
+     "producto": "Salsa de Tomate Gustadina Doypack 400 g"
     },
     "coral": {
-     "precio": 1.69,
+     "precio": 1.51,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/salsa-de-tomate-ecopack-los-andes-400g-8293.html",
+     "producto": "Salsa De Tomate Ecopack Los Andes 400g"
     }
    }
   },
   {
    "id": "cafe-200g",
-   "nombre": "Café soluble 200 g",
+   "nombre": "Café instantáneo 200 g",
    "categoria": "Desayuno",
    "cantidad": 200.0,
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 6.93,
+     "precio": 5.81,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 6.72,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 6.13,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/cafe-instantaneo-liofilizado-supermaxi-200-g-1193209",
+     "producto": "Café Instantáneo Liofilizado SUPERMAXI 200 G"
     },
     "mi_comisariato": {
-     "precio": 6.92,
+     "precio": 9.69,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 6.8,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/cafe-instantaneo-don-cafe-supremo-200-g/1094778/",
+     "producto": "Café Instantáneo Don Café Supremo 200 g"
     }
    }
   },
   {
    "id": "chocolate-polvo-400g",
-   "nombre": "Chocolate en polvo 400 g",
+   "nombre": "Cocoa o chocolate en polvo 400 g",
    "categoria": "Desayuno",
    "cantidad": 400.0,
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 3.91,
+     "precio": 1.55,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/cocoa-en-polvo-la-original-400-g-1927856",
+     "producto": "Cocoa En Polvo LA ORIGINAL 400 G"
     },
     "aki": {
-     "precio": 3.22,
+     "precio": 1.55,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/cocoa-en-polvo-la-original-400-g-1927856",
+     "producto": "Cocoa En Polvo LA ORIGINAL 400 G"
     },
     "tia": {
-     "precio": 3.25,
+     "precio": 2.29,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 3.34,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "pan-molde",
-   "nombre": "Pan de molde blanco",
-   "categoria": "Desayuno",
-   "cantidad": 1.0,
-   "unidad": "u",
-   "precios": {
-    "supermaxi": {
-     "precio": 2.57,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 2.17,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 2.2,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/chocolate-en-polvo-cocoa-la-universal-400-g-252004000.html",
+     "producto": "CHOCOLATE EN POLVO COCOA LA UNIVERSAL 400 G"
     },
     "mi_comisariato": {
-     "precio": 2.16,
+     "precio": 2.15,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 2.16,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "galletas-paquete",
-   "nombre": "Galletas de sal (paquete)",
-   "categoria": "Desayuno",
-   "cantidad": 1.0,
-   "unidad": "u",
-   "precios": {
-    "supermaxi": {
-     "precio": 1.47,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 1.27,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 1.32,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 1.32,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 1.28,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/cocoa-en-polvo-la-universal-doypack-400-g/1021663/",
+     "producto": "Cocoa en Polvo La Universal Doypack 400 g"
     }
    }
   },
@@ -949,281 +695,34 @@
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 2.36,
+     "precio": 1.6,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/mermelada-de-guayaba-supermaxi-300-g-1709533",
+     "producto": "Mermelada De Guayaba SUPERMAXI 300 G"
     },
     "aki": {
-     "precio": 2.13,
+     "precio": 1.6,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/mermelada-de-pina-aki-300-g-1709542",
+     "producto": "Mermelada De Piña AKÍ 300 G"
     },
     "tia": {
-     "precio": 2.16,
+     "precio": 1.99,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/mermelada-facundo-300-g-frutilla-250958002.html",
+     "producto": "MERMELADA FACUNDO 300 G FRUTILLA"
     },
     "mi_comisariato": {
-     "precio": 2.36,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 2.18,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "papa-kg",
-   "nombre": "Papa chola (por kg)",
-   "categoria": "Frutas y verduras",
-   "cantidad": 1.0,
-   "unidad": "kg",
-   "precios": {
-    "supermaxi": {
-     "precio": 1.25,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 1.0,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 0.97,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 1.02,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 1.13,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "cebolla-kg",
-   "nombre": "Cebolla paiteña (por kg)",
-   "categoria": "Frutas y verduras",
-   "cantidad": 1.0,
-   "unidad": "kg",
-   "precios": {
-    "supermaxi": {
-     "precio": 1.63,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
      "precio": 1.59,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 1.61,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 1.53,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 1.54,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "tomate-kg",
-   "nombre": "Tomate riñón (por kg)",
-   "categoria": "Frutas y verduras",
-   "cantidad": 1.0,
-   "unidad": "kg",
-   "precios": {
-    "supermaxi": {
-     "precio": 2.21,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 1.74,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 1.81,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 1.81,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 1.93,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "platano-verde",
-   "nombre": "Plátano verde (unidad)",
-   "categoria": "Frutas y verduras",
-   "cantidad": 1.0,
-   "unidad": "u",
-   "precios": {
-    "aki": {
-     "precio": 0.29,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 0.31,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 0.27,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "guineo-kg",
-   "nombre": "Guineo (por kg)",
-   "categoria": "Frutas y verduras",
-   "cantidad": 1.0,
-   "unidad": "kg",
-   "precios": {
-    "supermaxi": {
-     "precio": 1.02,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 0.82,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 0.79,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 0.87,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 0.87,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "manzana-kg",
-   "nombre": "Manzana (por kg)",
-   "categoria": "Frutas y verduras",
-   "cantidad": 1.0,
-   "unidad": "kg",
-   "precios": {
-    "supermaxi": {
-     "precio": 3.63,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 2.93,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 3.07,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 2.99,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "limon-kg",
-   "nombre": "Limón (por kg)",
-   "categoria": "Frutas y verduras",
-   "cantidad": 1.0,
-   "unidad": "kg",
-   "precios": {
-    "supermaxi": {
-     "precio": 1.92,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 1.75,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 1.68,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/mermelada-superba-300-g-varios-sabores/1062973/",
+     "producto": "Mermelada Superba 300 g - Varios Sabores"
     },
     "coral": {
      "precio": 1.64,
      "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "agua-6l",
-   "nombre": "Agua sin gas 6 L",
-   "categoria": "Bebidas",
-   "cantidad": 6.0,
-   "unidad": "l",
-   "precios": {
-    "supermaxi": {
-     "precio": 2.04,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 1.86,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 1.74,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 1.91,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 1.75,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/mermelada-de-frutilla-maria-morena-300g-502.html",
+     "producto": "Mermelada De Frutilla Maria Morena 300G"
     }
    }
   },
@@ -1234,59 +733,56 @@
    "cantidad": 3.0,
    "unidad": "l",
    "precios": {
-    "supermaxi": {
-     "precio": 2.81,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 2.63,
-     "fecha": "2026-12-16",
-     "url": null
-    },
     "tia": {
-     "precio": 2.77,
+     "precio": 1.45,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/cola-pepsi-3-l-247045000.html",
+     "producto": "COLA PEPSI 3 L"
     },
     "mi_comisariato": {
-     "precio": 2.8,
+     "precio": 1.25,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 2.68,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/cola-pepsi-3-l/1005992/",
+     "producto": "Cola Pepsi 3 L"
     }
    }
   },
   {
    "id": "jugo-1l",
-   "nombre": "Jugo de naranja 1 L",
+   "nombre": "Jugo o néctar 1 L",
    "categoria": "Bebidas",
    "cantidad": 1.0,
    "unidad": "l",
    "precios": {
-    "aki": {
-     "precio": 1.7,
+    "supermaxi": {
+     "precio": 1.85,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/nectar-de-naranja-sin-azucar-anadida-natura-1000-ml-1995486",
+     "producto": "Néctar De Naranja Sin Azúcar Añadida NATURA 1000 Ml"
+    },
+    "aki": {
+     "precio": 1.38,
+     "fecha": "2026-12-16",
+     "url": "https://www.aki.com.ec/catalogo/nectar-de-naranja-tru-1-litro-1488409",
+     "producto": "Néctar De Naranja TRÜ 1 Litro"
     },
     "tia": {
-     "precio": 1.82,
+     "precio": 0.49,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/jugo-del-valle-fresh-950-ml-naranja-243097000.html",
+     "producto": "JUGO DEL VALLE FRESH 950 ML NARANJA"
     },
     "mi_comisariato": {
-     "precio": 1.89,
+     "precio": 1.21,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/jugo-pulp-nectar-durazno-1-l/908740/",
+     "producto": "Jugo Pulp Néctar Durazno 1 L"
     },
     "coral": {
-     "precio": 1.74,
+     "precio": 3.33,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/jugo-naranja-dhoy-1l-1120.html",
+     "producto": "Jugo Naranja Dhoy 1L"
     }
    }
   },
@@ -1297,59 +793,23 @@
    "cantidad": 2.0,
    "unidad": "kg",
    "precios": {
-    "supermaxi": {
-     "precio": 5.56,
-     "fecha": "2026-12-16",
-     "url": null
-    },
     "aki": {
-     "precio": 5.31,
+     "precio": 2.93,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 4.95,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/p-1995963",
+     "producto": "Detergente En Polvo Aroma Limón 4B 2 Kg"
     },
     "mi_comisariato": {
-     "precio": 5.6,
+     "precio": 2.94,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/detergente-en-polvo-aguila-real-2-kg/1001318/",
+     "producto": "Detergente en Polvo Aguila Real 2 kg"
     },
     "coral": {
-     "precio": 5.37,
+     "precio": 3.34,
      "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "jabon-ropa",
-   "nombre": "Jabón de ropa en barra",
-   "categoria": "Limpieza",
-   "cantidad": 1.0,
-   "unidad": "u",
-   "precios": {
-    "supermaxi": {
-     "precio": 0.99,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 0.85,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 0.84,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 0.85,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/detergente-polvo-aroma-floral-coral-2kg-x1mv044-un.html",
+     "producto": "Detergente En Polvo Coral Floral 2kg"
     }
    }
   },
@@ -1360,30 +820,23 @@
    "cantidad": 2.0,
    "unidad": "l",
    "precios": {
-    "supermaxi": {
-     "precio": 1.71,
-     "fecha": "2026-12-16",
-     "url": null
-    },
     "aki": {
-     "precio": 1.75,
+     "precio": 1.99,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/cloro-limon-aki-2000-ml-1945340",
+     "producto": "Cloro Limón AKÍ 2000 Ml"
     },
     "tia": {
-     "precio": 1.56,
+     "precio": 1.89,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/cloro-mayik-2000-ml-149732000.html",
+     "producto": "CLORO MAYIK 2000 ML"
     },
     "mi_comisariato": {
-     "precio": 1.64,
+     "precio": 1.79,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 1.57,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/blanqueador-liquido-tips-original-botella-2-l/910605/",
+     "producto": "Blanqueador Líquido Tips Original Botella 2 L"
     }
    }
   },
@@ -1395,29 +848,28 @@
    "unidad": "g",
    "precios": {
     "supermaxi": {
-     "precio": 1.87,
+     "precio": 0.84,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/lavavajillas-en-crema-con-extracto-de-aloe-vera-maximum-power-4b-500-g-1941239",
+     "producto": "Lavavajillas En Crema Con Extracto De Aloe Vera Maximum Power 4B 500 G"
     },
     "aki": {
-     "precio": 1.88,
+     "precio": 0.84,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/lavavajillas-en-crema-con-extracto-de-aloe-vera-maximum-power-4b-500-g-1941239",
+     "producto": "Lavavajillas En Crema Con Extracto De Aloe Vera Maximum Power 4B 500 G"
     },
     "tia": {
-     "precio": 1.64,
+     "precio": 0.89,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 1.75,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/lavavajilla-en-crema-aliada-en-tu-ahorro-500-g-limon-149813001.html",
+     "producto": "LAVAVAJILLA EN CREMA ALIADA EN TU AHORRO 500 G LIMON"
     },
     "coral": {
-     "precio": 1.62,
+     "precio": 1.66,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/lavavajilla-citricboom-crema-master-500g-122.html",
+     "producto": "Lavavajilla En Crema Master Citricboom 500g"
     }
    }
   },
@@ -1429,29 +881,22 @@
    "unidad": "l",
    "precios": {
     "supermaxi": {
-     "precio": 2.8,
+     "precio": 2.2,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/suavizante-de-ropa-naturals-spum-1000-ml-1865626",
+     "producto": "Suavizante De Ropa Naturals SPUM 1000 Ml"
     },
     "aki": {
-     "precio": 2.4,
+     "precio": 0.97,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "tia": {
-     "precio": 2.27,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/suavizante-floral-la-original-1-litro-1833387",
+     "producto": "Suavizante Floral LA ORIGINAL 1 Litro"
     },
     "mi_comisariato": {
-     "precio": 2.43,
+     "precio": 1.89,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 2.36,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/suavizante-mi-comisariato-flores-de-primavera-1-l/908313/",
+     "producto": "Suavizante Mi Comisariato Flores de Primavera 1 L"
     }
    }
   },
@@ -1462,25 +907,35 @@
    "cantidad": 12.0,
    "unidad": "u",
    "precios": {
-    "aki": {
-     "precio": 5.39,
+    "supermaxi": {
+     "precio": 2.31,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/papel-higienico-suave-y-resistente-la-original-12-rollos-1419640",
+     "producto": "Papel Higiénico Suave Y Resistente LA ORIGINAL 12 Rollos"
+    },
+    "aki": {
+     "precio": 4.19,
+     "fecha": "2026-12-16",
+     "url": "https://www.aki.com.ec/catalogo/papel-higienico-rollazo-hada-12-rollos-1716035",
+     "producto": "Papel Higiénico Rollazo HADA 12 Rollos"
     },
     "tia": {
-     "precio": 5.54,
+     "precio": 5.99,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/papel-higienico-doble-hoja-hada-40-m-x-12-140367000.html",
+     "producto": "PAPEL HIGIENICO DOBLE HOJA HADA 40 M X 12"
     },
     "mi_comisariato": {
-     "precio": 5.95,
+     "precio": 4.61,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/papel-higienico-elite-max-rendidor-30-mt-12-rollos/1116979/",
+     "producto": "Papel Higiénico Elite Max Rendidor 30 Mt - 12 Rollos"
     },
     "coral": {
-     "precio": 6.03,
+     "precio": 5.64,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/papel-hig-dolly-xg-3h-29met-4x121-475gr-13.html",
+     "producto": "Papel Higiénico Dolly XG 3 Hojas 29m x12 Rollos 1475g"
     }
    }
   },
@@ -1491,25 +946,23 @@
    "cantidad": 3.0,
    "unidad": "u",
    "precios": {
-    "supermaxi": {
-     "precio": 2.52,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 2.2,
-     "fecha": "2026-12-16",
-     "url": null
-    },
     "tia": {
-     "precio": 2.33,
+     "precio": 1.99,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/jabon-jolly-100-g-x-3-manzanilla-161805001.html",
+     "producto": "JABON JOLLY 100 G X 3 MANZANILLA"
+    },
+    "mi_comisariato": {
+     "precio": 1.59,
+     "fecha": "2026-12-16",
+     "url": "https://www.frecuento.com/pack-3-und-jabon-de-tocador-jolly-purificacion-profunda-300-g/1096022/",
+     "producto": "Pack 3 und. Jabón de Tocador Jolly Purificación Profunda 300 g"
     },
     "coral": {
-     "precio": 2.5,
+     "precio": 2.07,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/jabon-antibacterial-3pack-rexona-125g-10413.html",
+     "producto": "Jabón De Tocador Rexona Antibacterial 125g x3"
     }
    }
   },
@@ -1520,30 +973,29 @@
    "cantidad": 400.0,
    "unidad": "ml",
    "precios": {
-    "supermaxi": {
-     "precio": 5.15,
-     "fecha": "2026-12-16",
-     "url": null
-    },
     "aki": {
-     "precio": 4.2,
+     "precio": 1.9,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/shampoo-de-cabello-anticaspa-clans-400-ml-1773219",
+     "producto": "Shampoo De Cabello Anticaspa CLANS 400 Ml"
     },
     "tia": {
-     "precio": 4.37,
+     "precio": 4.99,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/shampoo-anticaspa-soul-care-400-ml-mas-shampoo-200-ml-169839000.html",
+     "producto": "SHAMPOO ANTICASPA SOUL CARE 400 ML MAS SHAMPOO 200 ML"
     },
     "mi_comisariato": {
-     "precio": 4.82,
+     "precio": 5.09,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/shampoo-ana-regenext-400-ml/1086888/",
+     "producto": "Shampoo Ana Regenext 400 ml"
     },
     "coral": {
-     "precio": 4.57,
+     "precio": 3.88,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/shampoo-manzanilla-angelino-400ml-6412.html",
+     "producto": "Shampoo De Manzanilla Angelino 400 Ml"
     }
    }
   },
@@ -1555,58 +1007,34 @@
    "unidad": "ml",
    "precios": {
     "supermaxi": {
-     "precio": 2.78,
+     "precio": 2.31,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.supermaxi.com/producto/pasta-dental-triple-accion-max-fluo-cardent-150-ml-1815304",
+     "producto": "Pasta Dental Triple Acción Max FLUO CARDENT 150 Ml"
     },
     "aki": {
-     "precio": 2.32,
+     "precio": 2.31,
      "fecha": "2026-12-16",
-     "url": null
-    },
-    "mi_comisariato": {
-     "precio": 2.44,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "coral": {
-     "precio": 2.58,
-     "fecha": "2026-12-16",
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "panales-m",
-   "nombre": "Pañales talla M (paquete)",
-   "categoria": "Aseo",
-   "cantidad": 1.0,
-   "unidad": "u",
-   "precios": {
-    "supermaxi": {
-     "precio": 13.11,
-     "fecha": "2026-12-16",
-     "url": null
-    },
-    "aki": {
-     "precio": 11.88,
-     "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.aki.com.ec/catalogo/pasta-dental-triple-accion-max-fluo-cardent-150-ml-1815304",
+     "producto": "Pasta Dental Triple Acción Max FLUO CARDENT 150 Ml"
     },
     "tia": {
-     "precio": 10.41,
+     "precio": 3.75,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.tia.com.ec/crema-dental-colgate-triple-accion-150-ml-menta-original-168335000.html",
+     "producto": "CREMA DENTAL COLGATE TRIPLE ACCION 150 ML MENTA ORIGINAL"
     },
     "mi_comisariato": {
-     "precio": 12.37,
+     "precio": 1.89,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://www.frecuento.com/pasta-dental-dentotal-150-ml/990314/",
+     "producto": "Pasta Dental Dentotal 150 ml"
     },
     "coral": {
-     "precio": 11.73,
+     "precio": 2.46,
      "fecha": "2026-12-16",
-     "url": null
+     "url": "https://coralhipermercados.com/crema-dental-full-menta-blendax-150cc-10654.html",
+     "producto": "Pasta Dental Full Menta Blendax 150 Ml"
     }
    }
   }
