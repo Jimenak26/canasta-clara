@@ -26,7 +26,7 @@ jobs:
         run: pip install -r extractor/requirements.txt
       - name: Extraer precios
         working-directory: extractor
-        run: python extraer.py
+        run: python -u extraer.py
       - name: Guardar precios nuevos
         run: |
           git config user.name "github-actions[bot]"
