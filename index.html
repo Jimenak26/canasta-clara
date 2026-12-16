@@ -56,6 +56,9 @@ h2{font-size:26px;font-weight:800;margin:4px 0 4px}
 .cans{display:grid;gap:12px}
 .can{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px;text-align:left;width:100%}
 .can:hover{border-color:var(--g)}
+.can.fiesta{border-color:var(--o);background:var(--o2)}
+.can.fiesta .ic{background:var(--o);color:#231100}
+.sec{font-size:19px;font-weight:800;margin:10px 0 0;color:var(--mut)}
 .can .ic{width:56px;height:56px;border-radius:16px;background:var(--g2);display:grid;place-items:center;font-size:30px;color:var(--gt)}
 .can h3{font-size:21px;font-weight:800}
 .can p{margin:2px 0 0;font-size:15px;color:var(--mut)}
@@ -177,6 +180,9 @@ const put=(k,v)=>{try{localStorage.setItem('ah-'+k,JSON.stringify(v))}catch(e){}
 const CONTACTO_WA='';
 let H=null;
 const CANASTAS=[
+ {id:'cena-navidad',n:'Cena navideña',ic:'ti-christmas-tree',d:'Para la Nochebuena en familia',fiesta:true,p:['pernilito-1kg','arroz-2kg','aceite-2l','mayonesa-200g','durazno-820g','crema-leche-200ml','pan-pascua','cola-3l']},
+ {id:'postres-navidad',n:'Postres y chocolate navideño',ic:'ti-cake',d:'Chocolate caliente, panetón y dulce',fiesta:true,p:['pan-pascua','chocolate-polvo-400g','leche-1l','condensada-397g','crema-leche-200ml','durazno-820g','azucar-2kg']},
+ {id:'fin-de-anio',n:'Brindis de fin de año',ic:'ti-confetti',d:'Para esperar el año nuevo',fiesta:true,p:['sidra-750ml','pan-pascua','cola-3l','jugo-1l']},
  {id:'semana',n:'Canasta de la semana',ic:'ti-shopping-cart',d:'Lo básico para la casa',p:['arroz-2kg','azucar-2kg','aceite-2l','fideo-400g','lenteja-500g','leche-1l','huevos-30','atun-180g','sal-1kg','papel-higienico-12']},
  {id:'despensa',n:'Despensa básica',ic:'ti-bowl',d:'Granos y enlatados',p:['arroz-2kg','azucar-2kg','aceite-2l','fideo-400g','lenteja-500g','frejol-500g','harina-1kg','sal-1kg','sardina-425g','salsa-tomate-400g']},
  {id:'desayuno',n:'Desayuno en familia',ic:'ti-coffee',d:'Leche, café y algo más',p:['leche-1l','cafe-200g','chocolate-polvo-400g','mermelada-300g','mantequilla-250g','queso-500g','huevos-12','jugo-1l']},
@@ -213,20 +219,25 @@ function ganador(T,titulo){
 function vInicio(){
  const mes=hoy().slice(0,7);
  $('mes-num').textContent=$$(compras.filter(c=>c.fecha.startsWith(mes)).reduce((a,c)=>a+c.ahorro,0));
- $('cans').innerHTML=CANASTAS.map(c=>{const it={};c.p.forEach(id=>it[id]=1);const T=totales(it);
-  return `<button class="can" data-c="${c.id}"><span class="ic"><i class="ti ${c.ic}" aria-hidden="true"></i></span><span><h3>${esc(c.n)}</h3><p>${c.p.length} productos. Más barata en ${esc(T.mejor.n)}</p></span><span class="pr"><span class="num">${$$(T.mejor.s)}</span><small>desde</small></span></button>`}).join('');
+ // las canastas de fiestas se ven hasta el 2 de enero, y solo cuando ya hay precios de sus productos
+ const md=hoy().slice(5),fiestas=md>='11-15'||md<='01-02';
+ const visibles=CANASTAS.filter(c=>(!c.fiesta||fiestas)&&c.p.filter(id=>prod(id)&&Object.keys(prod(id).precios||{}).length).length>=Math.ceil(c.p.length*0.75));
+ const tarjeta=c=>{const it={};c.p.filter(prod).forEach(id=>it[id]=1);const T=totales(it);
+  return `<button class="can${c.fiesta?' fiesta':''}" data-c="${c.id}"><span class="ic"><i class="ti ${c.ic}" aria-hidden="true"></i></span><span><h3>${esc(c.n)}</h3><p>${c.p.length} productos. Más barata en ${esc(T.mejor.n)}</p></span><span class="pr"><span class="num">${$$(T.mejor.s)}</span><small>desde</small></span></button>`};
+ const fi=visibles.filter(c=>c.fiesta),no=visibles.filter(c=>!c.fiesta);
+ $('cans').innerHTML=(fi.length?`<h3 class="sec">Para estas fiestas</h3>${fi.map(tarjeta).join('')}<h3 class="sec">Para todos los días</h3>`:'')+no.map(tarjeta).join('');
 }
 function vCanasta(){
- const c=CANASTAS.find(x=>x.id===canAbierta);const it={};c.p.forEach(id=>it[id]=1);const T=totales(it);
+ const c=CANASTAS.find(x=>x.id===canAbierta);const it={};c.p.filter(prod).forEach(id=>it[id]=1);const T=totales(it);
  $('v-canasta').innerHTML=`<button class="back" id="volver"><i class="ti ti-chevron-left" aria-hidden="true"></i>Canastas</button>
   <h2>${esc(c.n)}</h2><p class="lead">${esc(c.d)}. Precios del ${esc(fFecha(D.actualizado))}.</p>
   ${ganador(T,'Cómprala en')}
   <h3 style="font-size:21px;margin-top:6px">Total en cada supermercado</h3>${barras(T)}
   <div class="acts"><button class="btn o" id="a-lista"><i class="ti ti-list-check" aria-hidden="true"></i>Pasar a mi lista</button></div>
   <h3 style="font-size:21px">Qué trae</h3>
-  <div class="box">${c.p.map(id=>{const p=prod(id);const f=filas(p)[0];return `<div class="it"><span class="n">${esc(p.nombre)}<small>Más barato en ${esc(f?f.t:'—')}</small></span><span class="v">${f?$$(f.precio):''}</span></div>`}).join('')}</div>`;
+  <div class="box">${c.p.filter(prod).map(id=>{const p=prod(id);const f=filas(p)[0];return `<div class="it"><span class="n">${esc(p.nombre)}<small>Más barato en ${esc(f?f.t:'—')}</small></span><span class="v">${f?$$(f.precio):''}</span></div>`}).join('')}</div>`;
  $('volver').onclick=()=>ir('inicio');
- $('a-lista').onclick=()=>{c.p.forEach(id=>lista[id]=(lista[id]||0)+1);put('lista',lista);ir('lista')};
+ $('a-lista').onclick=()=>{c.p.filter(prod).forEach(id=>lista[id]=(lista[id]||0)+1);put('lista',lista);ir('lista')};
 }
 function vBuscar(){
  const cs=['Todos',...new Set(D.productos.map(p=>p.categoria))];
