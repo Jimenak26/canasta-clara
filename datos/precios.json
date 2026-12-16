@@ -160,6 +160,12 @@
    "cantidad": 500.0,
    "unidad": "g",
    "precios": {
+    "supermaxi": {
+     "precio": 1.49,
+     "fecha": "2026-12-16",
+     "url": "https://www.supermaxi.com/producto/lenteja-roja-crimson-supermaxi-500-g-1225020",
+     "producto": "Lenteja Roja Crimson SUPERMAXI 500 G"
+    },
     "aki": {
      "precio": 1.22,
      "fecha": "2026-12-16",
@@ -1035,6 +1041,249 @@
      "fecha": "2026-12-16",
      "url": "https://coralhipermercados.com/crema-dental-full-menta-blendax-150cc-10654.html",
      "producto": "Pasta Dental Full Menta Blendax 150 Ml"
+    }
+   }
+  },
+  {
+   "id": "pan-pascua",
+   "nombre": "Pan de pascua o panetón (420 a 500 g)",
+   "categoria": "Navidad",
+   "cantidad": 450.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.59,
+     "fecha": "2026-12-16",
+     "url": "https://www.supermaxi.com/producto/pan-de-pascua-con-frutas-confitadas-y-pasas-la-original-420-g-1003487",
+     "producto": "Pan De Pascua Con Frutas Confitadas Y Pasas LA ORIGINAL 420 G"
+    },
+    "aki": {
+     "precio": 3.68,
+     "fecha": "2026-12-16",
+     "url": "https://www.aki.com.ec/catalogo/paneton-con-chispas-de-chocolate-la-original-420-g-2012709",
+     "producto": "Panetón Con Chispas De Chocolate LA ORIGINAL 420 G"
+    },
+    "tia": {
+     "precio": 3.99,
+     "fecha": "2026-12-16",
+     "url": "https://www.tia.com.ec/pan-de-pascua-seleccion-by-tia-500-g-frutas-y-pasas-259209001.html",
+     "producto": "PAN DE PASCUA SELECCION BY TIA 500 G FRUTAS Y PASAS"
+    },
+    "mi_comisariato": {
+     "precio": 1.59,
+     "fecha": "2026-12-16",
+     "url": "https://www.frecuento.com/pan-de-pascua-la-espanola-jumbole-420-g/1011279/",
+     "producto": "Pan de Pascua La Española Jumbolé 420 g"
+    },
+    "coral": {
+     "precio": 2.48,
+     "fecha": "2026-12-16",
+     "url": "https://coralhipermercados.com/pan-de-pascua-g-o-450g-1977.html",
+     "producto": "Pan De Pascua G.o 450G"
+    }
+   }
+  },
+  {
+   "id": "pernilito-1kg",
+   "nombre": "Pernilito ahumado (900 g a 1 kg)",
+   "categoria": "Navidad",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 7.49,
+     "fecha": "2026-12-16",
+     "url": "https://www.supermaxi.com/producto/lo-pernilito-de-cerdo-ahumado-1936936",
+     "producto": "Pernilito De Cerdo Ahumado LA ORIGINAL 1 Kg"
+    },
+    "aki": {
+     "precio": 8.62,
+     "fecha": "2026-12-16",
+     "url": "https://www.aki.com.ec/catalogo/pernilito-de-cerdo-ahumado-la-original-1-kg-1936936",
+     "producto": "Pernilito De Cerdo Ahumado LA ORIGINAL 1 Kg"
+    },
+    "tia": {
+     "precio": 6.99,
+     "fecha": "2026-12-16",
+     "url": "https://www.tia.com.ec/pernilito-ahumado-la-europea-900-g-303005000.html",
+     "producto": "PERNILITO AHUMADO LA EUROPEA 900 G"
+    }
+   }
+  },
+  {
+   "id": "sidra-750ml",
+   "nombre": "Sidra 750 ml",
+   "categoria": "Navidad",
+   "cantidad": 750.0,
+   "unidad": "ml",
+   "precios": {
+    "supermaxi": {
+     "precio": 5.12,
+     "fecha": "2026-12-16",
+     "url": "https://www.supermaxi.com/producto/sidra-asturiana-mayador-750-ml-797378",
+     "producto": "Sidra Asturiana MAYADOR 750 Ml"
+    },
+    "aki": {
+     "precio": 5.12,
+     "fecha": "2026-12-16",
+     "url": "https://www.aki.com.ec/catalogo/sidra-asturiana-mayador-750-ml-797378",
+     "producto": "Sidra Asturiana MAYADOR 750 Ml"
+    },
+    "tia": {
+     "precio": 4.99,
+     "fecha": "2026-12-16",
+     "url": "https://www.tia.com.ec/sidra-el-mayu-750-ml-manzana-242708000.html",
+     "producto": "SIDRA EL MAYU 750 ML MANZANA"
+    },
+    "coral": {
+     "precio": 4.62,
+     "fecha": "2026-12-16",
+     "url": "https://coralhipermercados.com/champagne-sidral-manzana-750ml-1241.html",
+     "producto": "Champagne Grand Duval Sidral Manzana 750ml"
+    }
+   }
+  },
+  {
+   "id": "durazno-820g",
+   "nombre": "Duraznos en almíbar 820 g",
+   "categoria": "Navidad",
+   "cantidad": 820.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.15,
+     "fecha": "2026-12-16",
+     "url": "https://www.supermaxi.com/producto/duraznos-mitades-en-almibar-esy-820-g-1945693",
+     "producto": "Duraznos Mitades En Almíbar ESY 820 G"
+    },
+    "aki": {
+     "precio": 2.15,
+     "fecha": "2026-12-16",
+     "url": "https://www.aki.com.ec/catalogo/duraznos-mitades-en-almibar-esy-820-g-1945693",
+     "producto": "Duraznos Mitades En Almíbar ESY 820 G"
+    },
+    "tia": {
+     "precio": 1.99,
+     "fecha": "2026-12-16",
+     "url": "https://www.tia.com.ec/duraznos-en-almibar-facundo-820-g-250643000.html",
+     "producto": "DURAZNOS EN ALMIBAR FACUNDO 820 G"
+    },
+    "mi_comisariato": {
+     "precio": 2.91,
+     "fecha": "2026-12-16",
+     "url": "https://www.frecuento.com/durazno-en-almibar-sunshine-820g/1010186/",
+     "producto": "Durazno en Almíbar Sunshine 820g"
+    },
+    "coral": {
+     "precio": 2.81,
+     "fecha": "2026-12-16",
+     "url": "https://coralhipermercados.com/durazno-en-almibar-820g-fraile-xabe662-un.html",
+     "producto": "Durazno En Almíbar Fraile 820g"
+    }
+   }
+  },
+  {
+   "id": "condensada-397g",
+   "nombre": "Leche condensada 397 g",
+   "categoria": "Navidad",
+   "cantidad": 397.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.68,
+     "fecha": "2026-12-16",
+     "url": "https://www.supermaxi.com/producto/leche-condensada-sabor-ideal-la-original-397-g-1523427",
+     "producto": "Leche Condensada Sabor Ideal LA ORIGINAL 397 G"
+    },
+    "aki": {
+     "precio": 2.08,
+     "fecha": "2026-12-16",
+     "url": "https://www.aki.com.ec/catalogo/leche-condensada-sabor-ideal-la-original-397-g-1523427",
+     "producto": "Leche Condensada Sabor Ideal LA ORIGINAL 397 G"
+    },
+    "tia": {
+     "precio": 2.45,
+     "fecha": "2026-12-16",
+     "url": "https://www.tia.com.ec/leche-condensada-la-vaquita-393-g-257127000.html",
+     "producto": "LECHE CONDENSADA LA VAQUITA 393 G"
+    },
+    "mi_comisariato": {
+     "precio": 1.82,
+     "fecha": "2026-12-16",
+     "url": "https://www.frecuento.com/leche-condensada-mi-comisariato-lata-396g/925640/",
+     "producto": "Leche Condensada Mi Comisariato Lata 396g"
+    }
+   }
+  },
+  {
+   "id": "crema-leche-200ml",
+   "nombre": "Crema de leche 200 ml",
+   "categoria": "Navidad",
+   "cantidad": 200.0,
+   "unidad": "ml",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.16,
+     "fecha": "2026-12-16",
+     "url": "https://www.supermaxi.com/producto/crema-de-leche-para-cocinar-parmalat-200-ml-1894135",
+     "producto": "Crema De Leche Culinaria Liviana Para Repostería PARMALAT 200 Ml"
+    },
+    "aki": {
+     "precio": 0.93,
+     "fecha": "2026-12-16",
+     "url": "https://www.aki.com.ec/catalogo/crema-de-leche-tradicional-la-original-200-g-1548308",
+     "producto": "Crema De Leche Tradicional LA ORIGINAL 200 G"
+    },
+    "tia": {
+     "precio": 0.99,
+     "fecha": "2026-12-16",
+     "url": "https://www.tia.com.ec/crema-de-leche-ta-riko-200-g-339534000.html",
+     "producto": "CREMA DE LECHE TA'RIKO 200 G"
+    },
+    "mi_comisariato": {
+     "precio": 1.21,
+     "fecha": "2026-12-16",
+     "url": "https://www.frecuento.com/crema-de-leche-rey-carton-200-ml/1113040/",
+     "producto": "Crema de Leche Rey Cartón 200 ml"
+    },
+    "coral": {
+     "precio": 1.12,
+     "fecha": "2026-12-16",
+     "url": "https://coralhipermercados.com/crema-de-leche-culinaria-uht-funda-parma-7510.html",
+     "producto": "Crema De Leche Parmalat 200ml"
+    }
+   }
+  },
+  {
+   "id": "mayonesa-200g",
+   "nombre": "Mayonesa 200 g",
+   "categoria": "Navidad",
+   "cantidad": 200.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 0.74,
+     "fecha": "2026-12-16",
+     "url": "https://www.supermaxi.com/producto/mayonesa-de-mesa-la-original-200-g-1615149",
+     "producto": "Mayonesa De Mesa LA ORIGINAL 200 G"
+    },
+    "aki": {
+     "precio": 0.74,
+     "fecha": "2026-12-16",
+     "url": "https://www.aki.com.ec/catalogo/mayonesa-de-mesa-la-original-200-g-1615149",
+     "producto": "Mayonesa De Mesa LA ORIGINAL 200 G"
+    },
+    "tia": {
+     "precio": 0.99,
+     "fecha": "2026-12-16",
+     "url": "https://www.tia.com.ec/mayonesa-ta-riko-doypack-200-g-259168000.html",
+     "producto": "MAYONESA TA'RIKO DOYPACK 200 G"
+    },
+    "coral": {
+     "precio": 0.76,
+     "fecha": "2026-12-16",
+     "url": "https://coralhipermercados.com/mayonesa-tooodo-200g-x9502j1-un.html",
+     "producto": "Mayonesa Tooodo 200g"
     }
    }
   }
