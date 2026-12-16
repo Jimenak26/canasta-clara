@@ -79,26 +79,45 @@ def descargar(url):
 
 # ------------------------------------------------- formas de encontrar precio
 def precio_jsonld(soup):
-    """Datos estructurados schema.org (muchas tiendas los publican)."""
+    """Datos estructurados schema.org (muchas tiendas los publican).
+    Primero se busca el Producto principal de la página (no los "productos relacionados")."""
+    bloques = []
     for s in soup.find_all("script", type="application/ld+json"):
         try:
             datos = json.loads(s.string or "")
         except (ValueError, TypeError):
             continue
-        pila = [datos]
-        while pila:
-            x = pila.pop()
-            if isinstance(x, list):
-                pila.extend(x)
-            elif isinstance(x, dict):
-                ofertas = x.get("offers")
-                if ofertas:
-                    for o in (ofertas if isinstance(ofertas, list) else [ofertas]):
-                        if isinstance(o, dict):
-                            p = a_precio(o.get("price") or o.get("lowPrice"))
-                            if p:
-                                return p
-                pila.extend(v for v in x.values() if isinstance(v, (dict, list)))
+        bloques.extend(datos if isinstance(datos, list) else [datos])
+        for b in list(bloques):
+            if isinstance(b, dict) and "@graph" in b:
+                bloques.extend(b["@graph"])
+
+    def de_ofertas(x):
+        ofertas = x.get("offers") if isinstance(x, dict) else None
+        for o in (ofertas if isinstance(ofertas, list) else [ofertas] if ofertas else []):
+            if isinstance(o, dict):
+                p = a_precio(o.get("price") or o.get("lowPrice"))
+                if p:
+                    return p
+        return None
+
+    # 1) el Producto de primer nivel
+    for b in bloques:
+        if isinstance(b, dict) and "Product" in str(b.get("@type", "")):
+            p = de_ofertas(b)
+            if p:
+                return p
+    # 2) búsqueda a lo ancho: lo más cercano a la raíz va primero
+    cola = list(bloques)
+    while cola:
+        x = cola.pop(0)
+        if isinstance(x, dict):
+            p = de_ofertas(x)
+            if p:
+                return p
+            cola.extend(v for v in x.values() if isinstance(v, (dict, list)))
+        elif isinstance(x, list):
+            cola.extend(x)
     return None
 
 
