@@ -1,51 +1,32 @@
 id,nombre,categoria,cantidad,unidad,url_supermaxi,url_aki,url_tia,url_mi_comisariato,url_coral
-arroz-5lb,Arroz blanco 5 lb,Granos,5,lb,,,,,
-arroz-2kg,Arroz blanco 2 kg,Granos,2,kg,,,,,
-azucar-2kg,Azúcar blanca 2 kg,Granos,2,kg,,,,,
-aceite-1l,Aceite vegetal 1 L,Aceites,1,l,,,,,
-aceite-2l,Aceite vegetal 2 L,Aceites,2,l,,,,,
-fideo-400g,Fideo tallarín 400 g,Granos,400,g,,,,,
-lenteja-500g,Lenteja 500 g,Granos,500,g,,,,,
-frejol-500g,Fréjol rojo 500 g,Granos,500,g,,,,,
-avena-400g,Avena en hojuelas 400 g,Granos,400,g,,,,,
-harina-1kg,Harina de trigo 1 kg,Granos,1,kg,,,,,
-sal-1kg,Sal yodada 1 kg,Granos,1,kg,,,,,
-leche-1l,Leche entera 1 L,Lácteos,1,l,,,,,
-leche-polvo-400g,Leche en polvo 400 g,Lácteos,400,g,,,,,
-yogur-1l,Yogur bebible 1 L,Lácteos,1,l,,,,,
-queso-500g,Queso fresco 500 g,Lácteos,500,g,,,,,
-mantequilla-250g,Mantequilla 250 g,Lácteos,250,g,,,,,
-huevos-30,Huevos (cubeta 30 u),Lácteos,30,u,,,,,
-huevos-12,Huevos (12 u),Lácteos,12,u,,,,,
-pollo-entero-kg,Pollo entero (por kg),Carnes,1,kg,,,,,
-pechuga-kg,Pechuga de pollo (por kg),Carnes,1,kg,,,,,
-carne-molida-kg,Carne molida (por kg),Carnes,1,kg,,,,,
-salchicha-500g,Salchicha 500 g,Carnes,500,g,,,,,
-atun-180g,Atún en aceite 180 g,Enlatados,180,g,,,,,
-sardina-425g,Sardina en salsa de tomate 425 g,Enlatados,425,g,,,,,
-salsa-tomate-400g,Salsa de tomate 400 g,Enlatados,400,g,,,,,
-cafe-200g,Café soluble 200 g,Desayuno,200,g,,,,,
-chocolate-polvo-400g,Chocolate en polvo 400 g,Desayuno,400,g,,,,,
-pan-molde,Pan de molde blanco,Desayuno,1,u,,,,,
-galletas-paquete,Galletas de sal (paquete),Desayuno,1,u,,,,,
-mermelada-300g,Mermelada 300 g,Desayuno,300,g,,,,,
-papa-kg,Papa chola (por kg),Frutas y verduras,1,kg,,,,,
-cebolla-kg,Cebolla paiteña (por kg),Frutas y verduras,1,kg,,,,,
-tomate-kg,Tomate riñón (por kg),Frutas y verduras,1,kg,,,,,
-platano-verde,Plátano verde (unidad),Frutas y verduras,1,u,,,,,
-guineo-kg,Guineo (por kg),Frutas y verduras,1,kg,,,,,
-manzana-kg,Manzana (por kg),Frutas y verduras,1,kg,,,,,
-limon-kg,Limón (por kg),Frutas y verduras,1,kg,,,,,
-agua-6l,Agua sin gas 6 L,Bebidas,6,l,,,,,
-cola-3l,Gaseosa cola 3 L,Bebidas,3,l,,,,,
-jugo-1l,Jugo de naranja 1 L,Bebidas,1,l,,,,,
-detergente-2kg,Detergente en polvo 2 kg,Limpieza,2,kg,,,,,
-jabon-ropa,Jabón de ropa en barra,Limpieza,1,u,,,,,
-cloro-2l,Cloro 2 L,Limpieza,2,l,,,,,
-lavavajilla-500g,Lavavajilla en crema 500 g,Limpieza,500,g,,,,,
-suavizante-1l,Suavizante de ropa 1 L,Limpieza,1,l,,,,,
-papel-higienico-12,Papel higiénico 12 rollos,Aseo,12,u,,,,,
-jabon-tocador-3,Jabón de tocador (pack 3),Aseo,3,u,,,,,
-shampoo-400ml,Shampoo 400 ml,Aseo,400,ml,,,,,
-pasta-dental-150ml,Pasta dental 150 ml,Aseo,150,ml,,,,,
-panales-m,Pañales talla M (paquete),Aseo,1,u,,,,,
+arroz-2kg,Arroz blanco 2 kg,Granos,2,kg,https://www.supermaxi.com/producto/arroz-blanco-seleccionado-premium-grado-1-banquete-2-kg-1324246,https://www.aki.com.ec/catalogo/arroz-blanco-seleccionado-premium-grado-1-banquete-2-kg-1324246,https://www.tia.com.ec/arroz-aliada-en-tu-ahorro-2-kg-259140000.html,https://www.frecuento.com/arroz-calidad-solo-arroz-2-kg/909489/,https://coralhipermercados.com/arroz-banquete-2kg-9709.html
+azucar-2kg,Azúcar blanca 2 kg,Granos,2,kg,https://www.supermaxi.com/producto/azucar-blanca-granulada-de-mesa-tababuela-funda-2-kg-1497963,https://www.aki.com.ec/catalogo/p-1497963,https://www.tia.com.ec/azucar-san-carlos-2-kg-251221000.html,https://www.frecuento.com/azucar-mi-comisariato-2-kg/909505/,https://coralhipermercados.com/azucar-blanca-san-carlos-2kg-8859.html
+aceite-2l,Aceite vegetal 2 L,Aceites,2,l,https://www.supermaxi.com/producto/aceite-comestible-original-la-favorita-2000-ml-836252,,https://www.tia.com.ec/aceite-la-favorita-2-l-257474000.html,https://www.frecuento.com/aceite-la-favorita-2-l/909442/,
+fideo-400g,Fideo 400 g,Granos,400,g,https://www.supermaxi.com/producto/tallarin-no-87-la-original-400-g-1907880,https://www.aki.com.ec/catalogo/tallarin-no-87-la-original-400-g-1907880,https://www.tia.com.ec/fideos-bolonia-400-g-codo-258747000.html,https://www.frecuento.com/fideo-tallarin-n87-cayambe-400-g/909783/,https://coralhipermercados.com/fideo-flor-de-oro-tallarin-400g.html
+lenteja-500g,Lenteja 500 g,Granos,500,g,https://www.supermaxi.com/producto/lenteja-roja-crimson-supermaxi-500-g-1225020,https://www.aki.com.ec/catalogo/lenteja-natural-aki-500-g-358073,https://www.tia.com.ec/lenteja-aliada-en-tu-ahorro-500-g-259848000.html,https://www.frecuento.com/lenteja-prodicereal-500-g/1092026/,https://coralhipermercados.com/lentejon-mas-corona-500g-9544.html
+frejol-500g,Fréjol 500 g,Granos,500,g,https://www.supermaxi.com/producto/frejol-rojo-el-artesanal-500-g-1986699,https://www.aki.com.ec/catalogo/frejol-negro-el-artesanal-500-g-1925926,https://www.tia.com.ec/frejol-negro-aliada-en-tu-ahorro-500-g-259956000.html,https://www.frecuento.com/frejol-negro-mi-comisariato-500g/911258/,https://coralhipermercados.com/frejol-negro-la-pradera-500g-9519.html
+harina-1kg,Harina de trigo 1 kg,Granos,1,kg,https://www.supermaxi.com/producto/harina-sin-polvo-para-hornear-ya-1-kg-874655,https://www.aki.com.ec/catalogo/harina-de-trigo-con-polvo-hornear-santa-lucia-1000-g-351888,https://www.tia.com.ec/harina-de-trigo-fortificada-toscana-1-kg-255562000.html,https://www.frecuento.com/harina-de-trigo-mi-comisariato-con-polvo-de-hornear-1-kg/911175/,https://coralhipermercados.com/harina-de-trigo-sin-polvo-coral-1kg-x99009r-un.html
+sal-1kg,Sal 1 kg,Granos,1,kg,https://www.supermaxi.com/producto/sal-marina-fina-de-mesa-proalmex-1-kg-1745744,https://www.aki.com.ec/catalogo/sal-super-refinada-cris-sal-1000-g-362147,https://www.tia.com.ec/sal-yodada-aliada-en-tu-ahorro-1-kg-259177000.html,https://www.frecuento.com/sal-de-mesa-madrina-1-kg/1112905/,https://coralhipermercados.com/sal-crisal-1kg-7405.html
+leche-1l,Leche entera 1 L,Lácteos,1,l,https://www.supermaxi.com/producto/leche-entera-entera-en-funda-el-artesanal-1000-ml-2012964,https://www.aki.com.ec/catalogo/leche-entera-entera-en-funda-el-artesanal-1000-ml-2012964,https://www.tia.com.ec/leche-aliada-en-tu-ahorro-tetrabrik-1-l-entera-c-339603000.html,https://www.frecuento.com/leche-entera-reyleche-carton-1l/908754/,
+leche-polvo-400g,Leche en polvo 400 g,Lácteos,400,g,https://www.supermaxi.com/producto/leche-en-polvo-fortificada-el-artesanal-400-g-1990178,https://www.aki.com.ec/catalogo/leche-en-polvo-fortificada-el-artesanal-400-g-1990178,https://www.tia.com.ec/leche-en-polvo-aliada-en-tu-ahorro-400-g-entera-339608000.html,https://www.frecuento.com/leche-en-polvo-fortificada-nutri-funda-400-g/924799/,https://coralhipermercados.com/leche-en-polvo-el-ordeno-400g-7854.html
+queso-500g,Queso fresco 500 g,Lácteos,500,g,https://www.supermaxi.com/producto/queso-fresco-fabrilav-500-g-1688299,https://www.aki.com.ec/catalogo/queso-fresco-cayambe-gonzalez-500-g-1734312,https://www.tia.com.ec/queso-fresco-el-guarandeno-500-g-278104000.html,,https://coralhipermercados.com/queso-fresco-nutri-500g-7789.html
+mantequilla-250g,Mantequilla 250 g,Lácteos,250,g,https://www.supermaxi.com/producto/mantequilla-sin-sal-supermaxi-250-g-359154,https://www.aki.com.ec/catalogo/mantequilla-sin-sal-aki-250-g-1386836,https://www.tia.com.ec/mantequilla-floralp-250-g-sin-sal-271322000.html,,https://coralhipermercados.com/mantequilla-sin-sal-nutri-250g-7826.html
+huevos-30,Huevos (30 u),Lácteos,30,u,https://www.supermaxi.com/producto/huevos-medianos-el-artesanal-x-30-uds-1942229,https://www.aki.com.ec/catalogo/huevos-medianos-kiki-riki-x-30-uds-1662434,,,https://coralhipermercados.com/huevos-coral-pequenos-x30-xy8v06d-un.html
+huevos-12,Huevos (12 u),Lácteos,12,u,https://www.supermaxi.com/producto/huevos-extra-grandes-kiki-riki-x-12-uds-1188302,https://www.aki.com.ec/catalogo/huevos-extra-grandes-kiki-riki-x-12-uds-1188302,,,https://coralhipermercados.com/huevos-medianos-bio-x12-7959.html
+salchicha-500g,Salchicha 500 g,Carnes,500,g,https://www.supermaxi.com/producto/salchichas-vienesa-juris-500-g-350929,,,,https://coralhipermercados.com/salchichas-vienesas-500g-juris-x0m0792-un.html
+atun-180g,Atún en aceite 180 g,Enlatados,180,g,https://www.supermaxi.com/producto/atun-lomitos-en-aceite-de-girasol-el-artesanal-180-g-1872776,https://www.aki.com.ec/catalogo/atun-lomitos-en-aceite-de-girasol-el-artesanal-180-g-1872776,https://www.tia.com.ec/atun-lomitos-en-aceite-girasol-aliada-en-tu-ahorro-180-g-a-f-259964000.html,https://www.frecuento.com/atun-mi-comisariato-lomitos-en-aceite-de-girasol-180g/909869/,https://coralhipermercados.com/atun-lomitos-en-aceite-abre-facil-real-1-8062.html
+sardina-425g,Sardina en salsa de tomate 425 g,Enlatados,425,g,https://www.supermaxi.com/producto/sardina-en-salsa-de-tomate-la-original-425-g-1886852,https://www.aki.com.ec/catalogo/sardina-en-salsa-de-tomate-la-original-425-g-1886852,https://www.tia.com.ec/sardinas-en-salsa-de-tomate-ta-riko-425-g-a-f-259944000.html,https://www.frecuento.com/sardinas-en-tomate-mi-comisariato-425g/909566/,https://coralhipermercados.com/sardina-oval-en-salsa-de-tomate-425g-cor-8141.html
+salsa-tomate-400g,Salsa de tomate 400 g,Enlatados,400,g,https://www.supermaxi.com/producto/salsa-de-tomate-clasica-supermaxi-doypack-400-g-1904715,https://www.aki.com.ec/catalogo/salsa-de-tomate-basica-aki-400-g-1904741,https://www.tia.com.ec/salsa-de-tomate-gustadina-doypack-400-g-250105000.html,https://www.frecuento.com/salsa-de-tomate-gustadina-doypack-400-g/1073611/,https://coralhipermercados.com/salsa-de-tomate-ecopack-los-andes-400g-8293.html
+cafe-200g,Café instantáneo 200 g,Desayuno,200,g,https://www.supermaxi.com/producto/cafe-instantaneo-liofilizado-supermaxi-200-g-1193209,,,https://www.frecuento.com/cafe-instantaneo-don-cafe-supremo-200-g/1094778/,
+chocolate-polvo-400g,Cocoa o chocolate en polvo 400 g,Desayuno,400,g,https://www.supermaxi.com/producto/cocoa-en-polvo-la-original-400-g-1927856,https://www.aki.com.ec/catalogo/cocoa-en-polvo-la-original-400-g-1927856,https://www.tia.com.ec/chocolate-en-polvo-cocoa-la-universal-400-g-252004000.html,https://www.frecuento.com/cocoa-en-polvo-la-universal-doypack-400-g/1021663/,
+mermelada-300g,Mermelada 300 g,Desayuno,300,g,https://www.supermaxi.com/producto/mermelada-de-guayaba-supermaxi-300-g-1709533,https://www.aki.com.ec/catalogo/mermelada-de-pina-aki-300-g-1709542,https://www.tia.com.ec/mermelada-facundo-300-g-frutilla-250958002.html,https://www.frecuento.com/mermelada-superba-300-g-varios-sabores/1062973/,https://coralhipermercados.com/mermelada-de-frutilla-maria-morena-300g-502.html
+cola-3l,Gaseosa cola 3 L,Bebidas,3,l,,,https://www.tia.com.ec/cola-pepsi-3-l-247045000.html,https://www.frecuento.com/cola-pepsi-3-l/1005992/,
+jugo-1l,Jugo o néctar 1 L,Bebidas,1,l,https://www.supermaxi.com/producto/nectar-de-naranja-sin-azucar-anadida-natura-1000-ml-1995486,https://www.aki.com.ec/catalogo/nectar-de-naranja-tru-1-litro-1488409,https://www.tia.com.ec/jugo-del-valle-fresh-950-ml-naranja-243097000.html,https://www.frecuento.com/jugo-pulp-nectar-durazno-1-l/908740/,https://coralhipermercados.com/jugo-naranja-dhoy-1l-1120.html
+detergente-2kg,Detergente en polvo 2 kg,Limpieza,2,kg,,https://www.aki.com.ec/catalogo/p-1995963,,https://www.frecuento.com/detergente-en-polvo-aguila-real-2-kg/1001318/,https://coralhipermercados.com/detergente-polvo-aroma-floral-coral-2kg-x1mv044-un.html
+cloro-2l,Cloro 2 L,Limpieza,2,l,,https://www.aki.com.ec/catalogo/cloro-limon-aki-2000-ml-1945340,https://www.tia.com.ec/cloro-mayik-2000-ml-149732000.html,https://www.frecuento.com/blanqueador-liquido-tips-original-botella-2-l/910605/,
+lavavajilla-500g,Lavavajilla en crema 500 g,Limpieza,500,g,https://www.supermaxi.com/producto/lavavajillas-en-crema-con-extracto-de-aloe-vera-maximum-power-4b-500-g-1941239,https://www.aki.com.ec/catalogo/lavavajillas-en-crema-con-extracto-de-aloe-vera-maximum-power-4b-500-g-1941239,https://www.tia.com.ec/lavavajilla-en-crema-aliada-en-tu-ahorro-500-g-limon-149813001.html,,https://coralhipermercados.com/lavavajilla-citricboom-crema-master-500g-122.html
+suavizante-1l,Suavizante de ropa 1 L,Limpieza,1,l,https://www.supermaxi.com/producto/suavizante-de-ropa-naturals-spum-1000-ml-1865626,https://www.aki.com.ec/catalogo/suavizante-floral-la-original-1-litro-1833387,,https://www.frecuento.com/suavizante-mi-comisariato-flores-de-primavera-1-l/908313/,
+papel-higienico-12,Papel higiénico 12 rollos,Aseo,12,u,https://www.supermaxi.com/producto/papel-higienico-suave-y-resistente-la-original-12-rollos-1419640,https://www.aki.com.ec/catalogo/papel-higienico-rollazo-hada-12-rollos-1716035,https://www.tia.com.ec/papel-higienico-doble-hoja-hada-40-m-x-12-140367000.html,https://www.frecuento.com/papel-higienico-elite-max-rendidor-30-mt-12-rollos/1116979/,https://coralhipermercados.com/papel-hig-dolly-xg-3h-29met-4x121-475gr-13.html
+jabon-tocador-3,Jabón de tocador (pack 3),Aseo,3,u,,,https://www.tia.com.ec/jabon-jolly-100-g-x-3-manzanilla-161805001.html,https://www.frecuento.com/pack-3-und-jabon-de-tocador-jolly-purificacion-profunda-300-g/1096022/,https://coralhipermercados.com/jabon-antibacterial-3pack-rexona-125g-10413.html
+shampoo-400ml,Shampoo 400 ml,Aseo,400,ml,,https://www.aki.com.ec/catalogo/shampoo-de-cabello-anticaspa-clans-400-ml-1773219,https://www.tia.com.ec/shampoo-anticaspa-soul-care-400-ml-mas-shampoo-200-ml-169839000.html,https://www.frecuento.com/shampoo-ana-regenext-400-ml/1086888/,https://coralhipermercados.com/shampoo-manzanilla-angelino-400ml-6412.html
+pasta-dental-150ml,Pasta dental 150 ml,Aseo,150,ml,https://www.supermaxi.com/producto/pasta-dental-triple-accion-max-fluo-cardent-150-ml-1815304,https://www.aki.com.ec/catalogo/pasta-dental-triple-accion-max-fluo-cardent-150-ml-1815304,https://www.tia.com.ec/crema-dental-colgate-triple-accion-150-ml-menta-original-168335000.html,https://www.frecuento.com/pasta-dental-dentotal-150-ml/990314/,https://coralhipermercados.com/crema-dental-full-menta-blendax-150cc-10654.html

@@ -168,23 +168,36 @@ def precio_frecuento(url):
     r = sesion.get(f"https://app.frecuento.com/products/{m.group(1)}/", timeout=60)
     r.raise_for_status()
     d = r.json()
-    return a_precio(d.get("amount_total") or d.get("amount_incl_tax"))
+    return a_precio(d.get("amount_total") or d.get("amount_incl_tax")), (d.get("name") or "").strip() or None
+
+
+def nombre_producto(soup):
+    """Nombre del producto tal como lo publica la tienda (para mostrar la marca)."""
+    for sel in ("h1", 'meta[property="og:title"]', "title"):
+        tag = soup.select_one(sel)
+        if tag:
+            t = (tag.get("content") or tag.get_text(" ", strip=True) or "").strip()
+            t = re.split(r"\s+[|\-–]\s+", t)[0].strip()
+            if t:
+                return t[:90]
+    return None
 
 
 def obtener_precio(tienda, url):
+    """Devuelve (precio, nombre del producto en esa tienda)."""
     if tienda == "mi_comisariato" and "frecuento.com" in url:
         try:
-            p = precio_frecuento(url)
+            p, nombre = precio_frecuento(url)
             if p:
-                return p
-        except (requests.RequestException, ValueError):
+                return p, nombre
+        except (requests.RequestException, ValueError, TypeError):
             pass  # probar con la página normal
     soup = BeautifulSoup(descargar(url), "html.parser")
     for forma in (precio_magento, precio_jsonld, precio_meta, precio_next_data, precio_texto):
         p = forma(soup)
         if p:
-            return p
-    return None
+            return p, nombre_producto(soup)
+    return None, None
 
 
 # ------------------------------------------------------------------ principal
@@ -224,12 +237,12 @@ def main():
             dato = None
             if url:
                 try:
-                    p = obtener_precio(clave, url)
+                    p, nombre = obtener_precio(clave, url)
                 except requests.RequestException as e:
-                    p = None
+                    p, nombre = None, None
                     print(f"  ! {fila['id']} / {clave}: {e}")
                 if p:
-                    dato = {"precio": p, "fecha": hoy, "url": url}
+                    dato = {"precio": p, "fecha": hoy, "url": url, "producto": nombre}
                     ok += 1
                 else:
                     fallos.append(f"{fila['id']} / {clave}")
