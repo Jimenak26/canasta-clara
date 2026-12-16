@@ -286,7 +286,7 @@ function vAhorro(){
   ${al.length?`<div class="box">${al.map(id=>{const p=prod(id),m=minP(p),a=alertas[id];return `<div class="it"><span class="n">${esc(p.nombre)}<small>${m<a.precio?'Bajó desde '+$$(a.precio):'Precio al marcar: '+$$(a.precio)}</small></span><span class="v">${$$(m)}</span><button class="ib al on" data-al="${esc(id)}" aria-label="Quitar aviso"><i class="ti ti-bell-off" aria-hidden="true"></i></button></div>`}).join('')}</div>`:'<p class="note">Toca la campana de un producto en Buscar y te avisaremos aquí arriba cuando baje de precio.</p>'}
   <p class="note">Los avisos aparecen cuando abres Ahorrito.</p>
   <details><summary>Cómo funciona Ahorrito</summary>
-   <p>Cada mañana revisamos los precios publicados en las tiendas en línea de Supermaxi, Akí, Tía, Mi Comisariato (Frecuento) y Coral. Ya incluyen IVA. En algunos locales pueden variar un poco.</p>
+   <p>Cada mañana revisamos los precios publicados en las tiendas en línea de Supermaxi, Akí, Tía, Mi Comisariato (Frecuento) y Coral. Ya incluyen IVA. Para Supermaxi y Akí usamos los precios de sus locales de Guayaquil (Albán Borja y Centenario); en otros locales pueden variar un poco.</p>
    <p>Cada cadena vende marcas distintas, así que comparamos el producto equivalente más barato de cada una. Debajo de cada precio ves la marca exacta.</p>
    <p>El orden de los precios nunca se paga: el más barato siempre aparece primero.</p>
   </details>

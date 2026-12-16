@@ -44,6 +44,10 @@ sesion.headers.update({
                   "(KHTML, like Gecko) Chrome/130.0 Safari/537.36",
     "Accept-Language": "es-EC,es;q=0.9",
 })
+# Supermaxi y Akí muestran precios según el local elegido. Usamos locales de Guayaquil:
+# Supermaxi Albán Borja (322) y Akí Centenario (361). Sin esto, la web usa un local de Quito.
+sesion.cookies.set("smx_local", "322", domain="www.supermaxi.com")
+sesion.cookies.set("aki_local", "361", domain="www.aki.com.ec")
 
 
 # ---------------------------------------------------------------- utilidades
