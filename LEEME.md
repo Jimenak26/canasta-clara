@@ -1,4 +1,4 @@
-# Canasta Clara
+# Ahorrito
 
 Comparador de precios de supermercados de Guayaquil.
 

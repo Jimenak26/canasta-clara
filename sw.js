@@ -1,6 +1,6 @@
 // Permite abrir la app sin internet con la última copia guardada.
 // Siempre intenta primero internet, así los cambios y precios nuevos se ven al instante.
-const CACHE = 'canasta-v1';
+const CACHE = 'ahorrito-v1';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
