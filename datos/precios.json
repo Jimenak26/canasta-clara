@@ -245,7 +245,7 @@
      "producto": "Harina Sin Polvo Para Hornear YA 1 KG"
     },
     "aki": {
-     "precio": 2.25,
+     "precio": 0.78,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/harina-de-trigo-con-polvo-hornear-santa-lucia-1000-g-351888",
      "producto": "Harina De Trigo Con Polvo Hornear SANTA LUCÍA 1000 G"
@@ -284,7 +284,7 @@
      "producto": "Sal Marina Fina De Mesa PROALMEX 1 Kg"
     },
     "aki": {
-     "precio": 0.52,
+     "precio": 0.42,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/sal-super-refinada-cris-sal-1000-g-362147",
      "producto": "Sal Super Refinada CRIS-SAL 1000 G"
@@ -317,13 +317,13 @@
    "unidad": "l",
    "precios": {
     "supermaxi": {
-     "precio": 0.79,
+     "precio": 0.75,
      "fecha": "2026-12-16",
      "url": "https://www.supermaxi.com/producto/leche-entera-entera-en-funda-el-artesanal-1000-ml-2012964",
      "producto": "Leche Entera Entera En Funda EL ARTESANAL 1000 Ml"
     },
     "aki": {
-     "precio": 0.79,
+     "precio": 0.75,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/leche-entera-entera-en-funda-el-artesanal-1000-ml-2012964",
      "producto": "Leche Entera Entera En Funda EL ARTESANAL 1000 Ml"
@@ -395,7 +395,7 @@
      "producto": "Queso Fresco FABRILAV 500 G"
     },
     "aki": {
-     "precio": 3.39,
+     "precio": 4.58,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/queso-fresco-cayambe-gonzalez-500-g-1734312",
      "producto": "Queso Fresco Cayambe GONZALEZ 500 G"
@@ -455,7 +455,7 @@
    "unidad": "u",
    "precios": {
     "supermaxi": {
-     "precio": 4.24,
+     "precio": 4.08,
      "fecha": "2026-12-16",
      "url": "https://www.supermaxi.com/producto/huevos-medianos-el-artesanal-x-30-uds-1942229",
      "producto": "Huevos Medianos EL ARTESANAL X 30 Uds"
@@ -707,7 +707,7 @@
      "producto": "Mermelada De Guayaba SUPERMAXI 300 G"
     },
     "aki": {
-     "precio": 1.6,
+     "precio": 1.28,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/mermelada-de-pina-aki-300-g-1709542",
      "producto": "Mermelada De Piña AKÍ 300 G"
@@ -767,7 +767,7 @@
      "producto": "Néctar De Naranja Sin Azúcar Añadida NATURA 1000 Ml"
     },
     "aki": {
-     "precio": 1.38,
+     "precio": 1.08,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/nectar-de-naranja-tru-1-litro-1488409",
      "producto": "Néctar De Naranja TRÜ 1 Litro"
@@ -920,7 +920,7 @@
      "producto": "Papel Higiénico Suave Y Resistente LA ORIGINAL 12 Rollos"
     },
     "aki": {
-     "precio": 4.19,
+     "precio": 4.82,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/papel-higienico-rollazo-hada-12-rollos-1716035",
      "producto": "Papel Higiénico Rollazo HADA 12 Rollos"
@@ -980,7 +980,7 @@
    "unidad": "ml",
    "precios": {
     "aki": {
-     "precio": 1.9,
+     "precio": 1.94,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/shampoo-de-cabello-anticaspa-clans-400-ml-1773219",
      "producto": "Shampoo De Cabello Anticaspa CLANS 400 Ml"
@@ -1019,7 +1019,7 @@
      "producto": "Pasta Dental Triple Acción Max FLUO CARDENT 150 Ml"
     },
     "aki": {
-     "precio": 2.31,
+     "precio": 2.69,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/pasta-dental-triple-accion-max-fluo-cardent-150-ml-1815304",
      "producto": "Pasta Dental Triple Acción Max FLUO CARDENT 150 Ml"
@@ -1058,7 +1058,7 @@
      "producto": "Pan De Pascua Con Frutas Confitadas Y Pasas LA ORIGINAL 420 G"
     },
     "aki": {
-     "precio": 3.68,
+     "precio": 1.43,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/paneton-con-chispas-de-chocolate-la-original-420-g-2012709",
      "producto": "Panetón Con Chispas De Chocolate LA ORIGINAL 420 G"
@@ -1097,7 +1097,7 @@
      "producto": "Pernilito De Cerdo Ahumado LA ORIGINAL 1 Kg"
     },
     "aki": {
-     "precio": 8.62,
+     "precio": 7.49,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/pernilito-de-cerdo-ahumado-la-original-1-kg-1936936",
      "producto": "Pernilito De Cerdo Ahumado LA ORIGINAL 1 Kg"
@@ -1196,7 +1196,7 @@
      "producto": "Leche Condensada Sabor Ideal LA ORIGINAL 397 G"
     },
     "aki": {
-     "precio": 2.08,
+     "precio": 1.68,
      "fecha": "2026-12-16",
      "url": "https://www.aki.com.ec/catalogo/leche-condensada-sabor-ideal-la-original-397-g-1523427",
      "producto": "Leche Condensada Sabor Ideal LA ORIGINAL 397 G"
