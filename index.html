@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canasta Clara</title>
+<meta name="claude:search" content="App web para comparar precios de productos básicos entre supermercados de Guayaquil. La persona busca un producto, ve qué cadena lo vende más barato y arma una lista de compras con el total por supermercado. Diseño móvil verde y blanco, parecido a una app comparadora de precios o de ofertas.">
+<meta name="theme-color" content="#0e6b4c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icono-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f5,#0d1512);--card:light-dark(#fff,#15211c);--ink:light-dark(#11211a,#e6efe9);--mut:light-dark(#5b6d64,#9db1a7);--line:light-dark(#dfe7e2,#24352d);--g:#0e6b4c;--g2:light-dark(#e3f2ea,#1b3a2e);--acc:#ffb020;--gt:light-dark(#0e6b4c,#5fd3a2);--bar:light-dark(#cfe5d9,#2b4a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--g);color:#fff;padding:18px 0 14px}
+header h1{margin:0;font-size:34px;line-height:1.05;font-weight:800}
+header p{margin:6px 0 0;color:#d4ece0;font-size:15px}
+#demo{display:none;margin-top:10px;background:#0a4f38;border-radius:8px;padding:6px 10px;font-size:13px;color:#ffe2a6}
+nav{display:flex;gap:8px;margin-top:14px}
+nav button{flex:1;min-height:44px;border:0;border-radius:12px;background:#0a5a40;color:#fff;font-weight:600}
+nav button[aria-selected=true]{background:#fff;color:var(--g)}
+nav b{background:var(--acc);color:#3b2600;border-radius:99px;padding:0 7px;margin-left:4px;font-size:13px}
+</style>
+<header>
+ <div class="wrap">
+  <h1>Canasta Clara</h1>
+  <p id="sub">Compara precios de supermercados en Guayaquil</p>
+  <div id="demo">Datos de prueba: los precios reales llegan cuando se active la actualización diaria.</div>
+  <nav role="tablist">
+   <button id="tab-c" role="tab" aria-selected="true">Comparar</button>
+   <button id="tab-l" role="tab" aria-selected="false">Mi lista <b id="cnt">0</b></button>
+  </nav>
+ </div>
+</header>
+
+<style>
+#vc,#vl{padding:14px 0 90px}
+#q{width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;padding:0 14px;background:var(--card);font-size:16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+.chips button{flex:none;min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
+.chips button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:12px}
+.top{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.top h3{margin:0;font-size:17px;line-height:1.25}
+.best{margin:4px 0 0;color:var(--mut);font-size:14px}
+.best strong{color:var(--gt)}
+.add{flex:none;min-width:44px;min-height:44px;border-radius:12px;border:0;background:var(--g2);color:var(--g);font-size:22px;font-weight:800}
+.add.on{background:var(--g);color:#fff;font-size:15px;padding:0 10px}
+.rows{margin-top:10px;display:grid;gap:6px}
+.r{display:grid;grid-template-columns:7.2em minmax(0,1fr) 4.6em;gap:8px;align-items:center;font-size:14px}
+.r .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.r .b{height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.r .b i{display:block;height:100%;background:var(--bar);border-radius:99px}
+.r.min .b i{background:var(--acc)}
+.r .p{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.r.min .p{color:var(--gt)}
+.r small{display:block;font-weight:400;color:var(--mut);font-size:12px}
+.u{margin-top:8px;color:var(--mut);font-size:13px}
+.empty{color:var(--mut);text-align:center;padding:40px 10px}
+</style>
+<main class="wrap">
+ <section id="vc">
+  <input id="q" type="search" placeholder="Buscar: arroz, leche, atún…" aria-label="Buscar producto" autocomplete="off">
+  <div class="chips" id="cats"></div>
+  <div id="list"><p class="empty">Cargando precios…</p></div>
+ </section>
+
+<style>
+#vl{display:none}
+.it{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.it:first-child{border-top:0}
+.it span{flex:1;font-size:15px}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:18px}
+.qty output{width:26px;text-align:center;font-weight:600}
+h2{font-size:20px;margin:18px 0 4px}
+.hint{color:var(--mut);font-size:14px;margin:0}
+.tot{display:grid;grid-template-columns:7.5em minmax(0,1fr) 5.4em;gap:8px;align-items:center;margin-top:10px}
+.tot .b{height:16px;border-radius:99px;background:var(--line);overflow:hidden}
+.tot .b i{display:block;height:100%;background:var(--bar)}
+.tot.min .b i{background:var(--acc)}
+.tot .p{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.tot.inc .p{color:var(--mut);font-weight:600}.tot small{grid-column:2/4;color:#b45309;font-size:12px;margin-top:-6px}
+.win{background:var(--g);color:#fff;border-radius:16px;padding:16px;margin-top:12px}
+.win b{font-size:28px;display:block;line-height:1.1}
+.mix{margin-top:12px;font-size:15px}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.acts a,.acts button{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 12px;border-radius:12px;font-weight:600;text-decoration:none;border:0}
+.acts a{background:#1f9d55;color:#fff}
+.acts button{background:var(--card);border:1px solid var(--line)}
+</style>
+ <section id="vl">
+  <div id="lst"></div>
+ </section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'$'+n.toFixed(2);
+const fmtFecha=f=>{if(!f)return'';const[y,m,d]=f.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('es-EC',{day:'numeric',month:'short'})};
+let D=null,cat='Todos',tab='c',lista={};
+try{lista=JSON.parse(localStorage.getItem('cc-lista')||'{}')}catch(e){}
+const guardar=()=>{try{localStorage.setItem('cc-lista',JSON.stringify(lista))}catch(e){}};
+
+// precio por kg / L / unidad
+function porUnidad(p,prod){
+  const c=prod.cantidad||1,u=prod.unidad;
+  const conv={g:[c/1000,'kg'],kg:[c,'kg'],lb:[c*0.4536,'kg'],ml:[c/1000,'L'],l:[c,'L'],u:[c,'unidad']}[u]||[c,'unidad'];
+  return money(p/conv[0])+' / '+conv[1];
+}
+function filas(prod){
+  return Object.entries(prod.precios).map(([k,v])=>({k,tienda:D.tiendas[k]||k,...v})).sort((a,b)=>a.precio-b.precio);
+}
+
+function renderCats(){
+  const cs=['Todos',...new Set(D.productos.map(p=>p.categoria))];
+  $('cats').innerHTML=cs.map(c=>`<button aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+}
+function renderLista(){
+  const q=$('q').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+  const ps=D.productos.filter(p=>(cat==='Todos'||p.categoria===cat)&&p.nombre.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').includes(q)&&Object.keys(p.precios).length);
+  if(!D.productos.some(p=>Object.keys(p.precios).length)){$('list').innerHTML='<p class="empty">Todavía no hay precios cargados. Vuelve más tarde.</p>';return}
+  if(!ps.length){$('list').innerHTML='<p class="empty">No encontramos ese producto. Prueba con otra palabra.</p>';return}
+  $('list').innerHTML=ps.map(p=>{
+    const f=filas(p),min=f[0].precio,max=f[f.length-1].precio,en=lista[p.id];
+    return `<article class="card"><div class="top"><div><h3>${esc(p.nombre)}</h3>
+      <p class="best">Más barato en <strong>${esc(f[0].tienda)}</strong>${f.length>1&&max>min?` · ahorras ${money(max-min)}`:''}</p></div>
+      <button class="add${en?' on':''}" data-a="${esc(p.id)}" aria-label="${en?'Quitar de':'Agregar a'} mi lista">${en?'En lista ✓':'+'}</button></div>
+      <div class="rows">${f.map((r,i)=>`<div class="r${r.precio===min?' min':''}"><span class="t">${esc(r.tienda)}</span>
+        <span class="b"><i style="width:${Math.max(8,r.precio/max*100)}%"></i></span>
+        <span class="p">${money(r.precio)}${r.vigente===false?`<small>al ${esc(fmtFecha(r.fecha))}</small>`:''}</span></div>`).join('')}</div>
+      <div class="u">${porUnidad(min,p)} en la opción más barata</div></article>`}).join('');
+}
+function renderMiLista(){
+  const ids=Object.keys(lista).filter(id=>D.productos.some(p=>p.id===id));
+  $('cnt').textContent=ids.length;
+  if(!ids.length){$('lst').innerHTML='<p class="empty">Tu lista está vacía.<br>Toca + en un producto para agregarlo.</p>';return}
+  const prods=ids.map(id=>D.productos.find(p=>p.id===id));
+  const tot={};
+  for(const k of Object.keys(D.tiendas)){tot[k]={s:0,f:0};}
+  let mix=0;
+  for(const p of prods){
+    const n=lista[p.id];
+    for(const k of Object.keys(D.tiendas)){const v=p.precios[k];if(v)tot[k].s+=v.precio*n;else tot[k].f++}
+    mix+=filas(p)[0].precio*n;
+  }
+  const arr=Object.entries(tot).map(([k,t])=>({k,...t,n:D.tiendas[k]})).sort((a,b)=>a.f-b.f||a.s-b.s);
+  const comp=arr.filter(a=>!a.f),mejor=comp[0]||arr[0],peor=comp.length?comp[comp.length-1]:null,max=Math.max(...arr.map(a=>a.s));
+  $('lst').innerHTML=`
+   <div class="win"><span>Te conviene ${esc(mejor.n)}</span><b>${money(mejor.s)}</b>
+   ${peor&&peor.k!==mejor.k?`<span>Ahorras ${money(peor.s-mejor.s)} frente a ${esc(peor.n)}</span>`:''}</div>
+   <h2>Total por supermercado</h2><p class="hint">Con las cantidades de tu lista.</p>
+   ${arr.map(a=>`<div class="tot${a.k===mejor.k?' min':''}${a.f?' inc':''}"><span>${esc(a.n)}</span><span class="b"><i style="width:${Math.max(6,a.s/max*100)}%"></i></span><span class="p">${money(a.s)}</span>${a.f?`<small>No tiene ${a.f} producto${a.f>1?'s':''} de tu lista</small>`:''}</div>`).join('')}
+   <p class="mix">Si compras cada producto donde está más barato: <b>${money(mix)}</b></p>
+   <h2>Productos</h2>
+   <div class="card" style="padding:4px 14px">${prods.map(p=>`<div class="it"><span>${esc(p.nombre)}</span>
+     <div class="qty"><button data-m="${esc(p.id)}" aria-label="Menos">−</button><output>${lista[p.id]}</output><button data-p="${esc(p.id)}" aria-label="Más">+</button></div></div>`).join('')}</div>
+   <div class="acts"><a id="wa" href="#">Compartir por WhatsApp</a><button id="vaciar">Vaciar lista</button></div>`;
+  const txt=`Mi lista en Canasta Clara (${prods.length} productos):\n`+arr.map(a=>`${a.n}: ${money(a.s)}${a.f?` (faltan ${a.f})`:''}`).join('\n')+`\nMás barato: ${mejor.n}`;
+  $('wa').href='https://wa.me/?text='+encodeURIComponent(txt);
+  $('wa').target='_blank';$('wa').rel='noopener';
+}
+function vista(t){
+  tab=t;$('vc').style.display=t==='c'?'block':'none';$('vl').style.display=t==='l'?'block':'none';
+  $('tab-c').setAttribute('aria-selected',t==='c');$('tab-l').setAttribute('aria-selected',t==='l');
+  if(t==='l')renderMiLista();window.scrollTo(0,0);
+}
+
+$('tab-c').onclick=()=>vista('c');$('tab-l').onclick=()=>vista('l');
+$('q').addEventListener('input',renderLista);
+$('cats').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;renderCats();renderLista()};
+$('list').onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;const id=b.dataset.a;if(lista[id])delete lista[id];else lista[id]=1;guardar();renderLista();$('cnt').textContent=Object.keys(lista).length};
+$('lst').onclick=e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.p)lista[t.dataset.p]++;
+  else if(t.dataset.m){if(--lista[t.dataset.m]<=0)delete lista[t.dataset.m]}
+  else if(t.id==='vaciar')lista={};
+  else return;
+  guardar();renderMiLista();
+};
+
+fetch('datos/precios.json?v='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  D=d;
+  $('sub').textContent=`Guayaquil · precios del ${fmtFecha(d.actualizado)} · ${d.productos.length} productos`;
+  if(d.demo)$('demo').style.display='block';
+  renderCats();renderLista();$('cnt').textContent=Object.keys(lista).filter(id=>d.productos.some(p=>p.id===id)).length;
+}).catch(()=>{$('list').innerHTML='<p class="empty">No se pudieron cargar los precios. Revisa tu conexión e inténtalo de nuevo.</p>'});
+
+if('serviceWorker' in navigator&&location.hostname.endsWith('github.io')){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+}
+</script>
+</body>
+</html>

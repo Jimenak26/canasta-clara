@@ -1,0 +1,40 @@
+name: Actualizar precios
+
+# Todos los días a las 06:00 de Ecuador (11:00 UTC). GitHub puede retrasarlo unos minutos.
+on:
+  schedule:
+    - cron: "0 11 * * *"
+  workflow_dispatch: # botón "Run workflow" para lanzarlo a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: precios
+  cancel-in-progress: false
+
+jobs:
+  extraer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: pip install -r extractor/requirements.txt
+      - name: Extraer precios
+        working-directory: extractor
+        run: python extraer.py
+      - name: Guardar precios nuevos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/precios.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -m "Precios del $(TZ=America/Guayaquil date +%Y-%m-%d)"
+            git push
+          fi

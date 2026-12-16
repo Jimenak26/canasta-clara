@@ -1,0 +1,1614 @@
+{
+ "actualizado": "2026-12-16",
+ "ciudad": "Guayaquil",
+ "demo": true,
+ "tiendas": {
+  "supermaxi": "Supermaxi",
+  "aki": "Akí",
+  "tia": "Tía",
+  "mi_comisariato": "Mi Comisariato",
+  "coral": "Coral"
+ },
+ "productos": [
+  {
+   "id": "arroz-5lb",
+   "nombre": "Arroz blanco 5 lb",
+   "categoria": "Granos",
+   "cantidad": 5.0,
+   "unidad": "lb",
+   "precios": {
+    "supermaxi": {
+     "precio": 3.26,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.89,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.97,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.9,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "arroz-2kg",
+   "nombre": "Arroz blanco 2 kg",
+   "categoria": "Granos",
+   "cantidad": 2.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.92,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.78,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.59,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 2.96,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.88,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "azucar-2kg",
+   "nombre": "Azúcar blanca 2 kg",
+   "categoria": "Granos",
+   "cantidad": 2.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 3.02,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.39,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 2.44,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.68,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "aceite-1l",
+   "nombre": "Aceite vegetal 1 L",
+   "categoria": "Aceites",
+   "cantidad": 1.0,
+   "unidad": "l",
+   "precios": {
+    "supermaxi": {
+     "precio": 3.17,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.76,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.56,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.92,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "aceite-2l",
+   "nombre": "Aceite vegetal 2 L",
+   "categoria": "Aceites",
+   "cantidad": 2.0,
+   "unidad": "l",
+   "precios": {
+    "supermaxi": {
+     "precio": 5.87,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 5.39,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 5.57,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 5.37,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 5.51,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "fideo-400g",
+   "nombre": "Fideo tallarín 400 g",
+   "categoria": "Granos",
+   "cantidad": 400.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.06,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 0.99,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 0.89,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 0.9,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 0.86,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "lenteja-500g",
+   "nombre": "Lenteja 500 g",
+   "categoria": "Granos",
+   "cantidad": 500.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.41,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.29,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.22,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.27,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.29,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "frejol-500g",
+   "nombre": "Fréjol rojo 500 g",
+   "categoria": "Granos",
+   "cantidad": 500.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.72,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.44,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.56,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.68,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.54,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "avena-400g",
+   "nombre": "Avena en hojuelas 400 g",
+   "categoria": "Granos",
+   "cantidad": 400.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.4,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.29,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.24,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.32,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.35,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "harina-1kg",
+   "nombre": "Harina de trigo 1 kg",
+   "categoria": "Granos",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.51,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.47,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.5,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.45,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.44,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "sal-1kg",
+   "nombre": "Sal yodada 1 kg",
+   "categoria": "Granos",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 0.7,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 0.55,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 0.55,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 0.61,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 0.54,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "leche-1l",
+   "nombre": "Leche entera 1 L",
+   "categoria": "Lácteos",
+   "cantidad": 1.0,
+   "unidad": "l",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.11,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.09,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.0,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.08,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "leche-polvo-400g",
+   "nombre": "Leche en polvo 400 g",
+   "categoria": "Lácteos",
+   "cantidad": 400.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 5.42,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 4.88,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 4.49,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 4.9,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "yogur-1l",
+   "nombre": "Yogur bebible 1 L",
+   "categoria": "Lácteos",
+   "cantidad": 1.0,
+   "unidad": "l",
+   "precios": {
+    "aki": {
+     "precio": 2.39,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.29,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.39,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "queso-500g",
+   "nombre": "Queso fresco 500 g",
+   "categoria": "Lácteos",
+   "cantidad": 500.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 3.89,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 3.85,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 3.56,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 3.82,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 4.04,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "mantequilla-250g",
+   "nombre": "Mantequilla 250 g",
+   "categoria": "Lácteos",
+   "cantidad": 250.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.58,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.17,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.22,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 2.53,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.17,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "huevos-30",
+   "nombre": "Huevos (cubeta 30 u)",
+   "categoria": "Lácteos",
+   "cantidad": 30.0,
+   "unidad": "u",
+   "precios": {
+    "supermaxi": {
+     "precio": 5.32,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 4.79,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 5.28,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 4.95,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "huevos-12",
+   "nombre": "Huevos (12 u)",
+   "categoria": "Lácteos",
+   "cantidad": 12.0,
+   "unidad": "u",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.22,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.13,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.08,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 2.01,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.22,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "pollo-entero-kg",
+   "nombre": "Pollo entero (por kg)",
+   "categoria": "Carnes",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 3.85,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 3.42,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 3.24,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 3.14,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "pechuga-kg",
+   "nombre": "Pechuga de pollo (por kg)",
+   "categoria": "Carnes",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 6.13,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 6.14,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 6.0,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 6.33,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 5.52,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "carne-molida-kg",
+   "nombre": "Carne molida (por kg)",
+   "categoria": "Carnes",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 8.02,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 7.72,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 7.81,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 7.99,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 7.14,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "salchicha-500g",
+   "nombre": "Salchicha 500 g",
+   "categoria": "Carnes",
+   "cantidad": 500.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 3.11,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.72,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.43,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 2.63,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.85,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "atun-180g",
+   "nombre": "Atún en aceite 180 g",
+   "categoria": "Enlatados",
+   "cantidad": 180.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.7,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.61,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.43,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.7,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.48,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "sardina-425g",
+   "nombre": "Sardina en salsa de tomate 425 g",
+   "categoria": "Enlatados",
+   "cantidad": 425.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.21,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.8,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.7,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.91,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "salsa-tomate-400g",
+   "nombre": "Salsa de tomate 400 g",
+   "categoria": "Enlatados",
+   "cantidad": 400.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.96,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.75,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.54,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.64,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.69,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "cafe-200g",
+   "nombre": "Café soluble 200 g",
+   "categoria": "Desayuno",
+   "cantidad": 200.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 6.93,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 6.72,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 6.13,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 6.92,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 6.8,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "chocolate-polvo-400g",
+   "nombre": "Chocolate en polvo 400 g",
+   "categoria": "Desayuno",
+   "cantidad": 400.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 3.91,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 3.22,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 3.25,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 3.34,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "pan-molde",
+   "nombre": "Pan de molde blanco",
+   "categoria": "Desayuno",
+   "cantidad": 1.0,
+   "unidad": "u",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.57,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.17,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.2,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 2.16,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.16,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "galletas-paquete",
+   "nombre": "Galletas de sal (paquete)",
+   "categoria": "Desayuno",
+   "cantidad": 1.0,
+   "unidad": "u",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.47,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.27,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.32,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.32,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.28,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "mermelada-300g",
+   "nombre": "Mermelada 300 g",
+   "categoria": "Desayuno",
+   "cantidad": 300.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.36,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.13,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.16,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 2.36,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.18,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "papa-kg",
+   "nombre": "Papa chola (por kg)",
+   "categoria": "Frutas y verduras",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.25,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.0,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 0.97,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.02,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.13,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "cebolla-kg",
+   "nombre": "Cebolla paiteña (por kg)",
+   "categoria": "Frutas y verduras",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.63,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.59,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.61,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.53,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.54,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "tomate-kg",
+   "nombre": "Tomate riñón (por kg)",
+   "categoria": "Frutas y verduras",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.21,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.74,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.81,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.81,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.93,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "platano-verde",
+   "nombre": "Plátano verde (unidad)",
+   "categoria": "Frutas y verduras",
+   "cantidad": 1.0,
+   "unidad": "u",
+   "precios": {
+    "aki": {
+     "precio": 0.29,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 0.31,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 0.27,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "guineo-kg",
+   "nombre": "Guineo (por kg)",
+   "categoria": "Frutas y verduras",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.02,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 0.82,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 0.79,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 0.87,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 0.87,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "manzana-kg",
+   "nombre": "Manzana (por kg)",
+   "categoria": "Frutas y verduras",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 3.63,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.93,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 3.07,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 2.99,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "limon-kg",
+   "nombre": "Limón (por kg)",
+   "categoria": "Frutas y verduras",
+   "cantidad": 1.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.92,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.75,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.68,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.64,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "agua-6l",
+   "nombre": "Agua sin gas 6 L",
+   "categoria": "Bebidas",
+   "cantidad": 6.0,
+   "unidad": "l",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.04,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.86,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.74,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.91,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.75,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "cola-3l",
+   "nombre": "Gaseosa cola 3 L",
+   "categoria": "Bebidas",
+   "cantidad": 3.0,
+   "unidad": "l",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.81,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.63,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.77,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 2.8,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.68,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "jugo-1l",
+   "nombre": "Jugo de naranja 1 L",
+   "categoria": "Bebidas",
+   "cantidad": 1.0,
+   "unidad": "l",
+   "precios": {
+    "aki": {
+     "precio": 1.7,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.82,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.89,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.74,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "detergente-2kg",
+   "nombre": "Detergente en polvo 2 kg",
+   "categoria": "Limpieza",
+   "cantidad": 2.0,
+   "unidad": "kg",
+   "precios": {
+    "supermaxi": {
+     "precio": 5.56,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 5.31,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 4.95,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 5.6,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 5.37,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "jabon-ropa",
+   "nombre": "Jabón de ropa en barra",
+   "categoria": "Limpieza",
+   "cantidad": 1.0,
+   "unidad": "u",
+   "precios": {
+    "supermaxi": {
+     "precio": 0.99,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 0.85,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 0.84,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 0.85,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "cloro-2l",
+   "nombre": "Cloro 2 L",
+   "categoria": "Limpieza",
+   "cantidad": 2.0,
+   "unidad": "l",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.71,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.75,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.56,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.64,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.57,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "lavavajilla-500g",
+   "nombre": "Lavavajilla en crema 500 g",
+   "categoria": "Limpieza",
+   "cantidad": 500.0,
+   "unidad": "g",
+   "precios": {
+    "supermaxi": {
+     "precio": 1.87,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 1.88,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 1.64,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 1.75,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 1.62,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "suavizante-1l",
+   "nombre": "Suavizante de ropa 1 L",
+   "categoria": "Limpieza",
+   "cantidad": 1.0,
+   "unidad": "l",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.8,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.4,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.27,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 2.43,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.36,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "papel-higienico-12",
+   "nombre": "Papel higiénico 12 rollos",
+   "categoria": "Aseo",
+   "cantidad": 12.0,
+   "unidad": "u",
+   "precios": {
+    "aki": {
+     "precio": 5.39,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 5.54,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 5.95,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 6.03,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "jabon-tocador-3",
+   "nombre": "Jabón de tocador (pack 3)",
+   "categoria": "Aseo",
+   "cantidad": 3.0,
+   "unidad": "u",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.52,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.2,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 2.33,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.5,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "shampoo-400ml",
+   "nombre": "Shampoo 400 ml",
+   "categoria": "Aseo",
+   "cantidad": 400.0,
+   "unidad": "ml",
+   "precios": {
+    "supermaxi": {
+     "precio": 5.15,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 4.2,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 4.37,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 4.82,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 4.57,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "pasta-dental-150ml",
+   "nombre": "Pasta dental 150 ml",
+   "categoria": "Aseo",
+   "cantidad": 150.0,
+   "unidad": "ml",
+   "precios": {
+    "supermaxi": {
+     "precio": 2.78,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 2.32,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 2.44,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 2.58,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "panales-m",
+   "nombre": "Pañales talla M (paquete)",
+   "categoria": "Aseo",
+   "cantidad": 1.0,
+   "unidad": "u",
+   "precios": {
+    "supermaxi": {
+     "precio": 13.11,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "aki": {
+     "precio": 11.88,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "tia": {
+     "precio": 10.41,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "mi_comisariato": {
+     "precio": 12.37,
+     "fecha": "2026-12-16",
+     "url": null
+    },
+    "coral": {
+     "precio": 11.73,
+     "fecha": "2026-12-16",
+     "url": null
+    }
+   }
+  }
+ ]
+}
